@@ -4,23 +4,23 @@ Depends: libc
 Provides: amdgpu-firmware-any
 Section: firmware
 Architecture: x86_64
-Installed-Size: 40511912
+Installed-Size: 40515420
 Filename: amdgpu-firmware_20260910-2_x86_64.ipk
-Size: 40172621
-SHA256sum: 131955dc3a12c2fee9e354c35cc1f76fa2c4a0aa3d0533c5a70d8ea575edb71f
+Size: 40175362
+SHA256sum: b97d549916240e186225a6c4b0ee71d41b2fd746ef35cc5fc6a7746f231ae1f5
 Description:  AMDGPU Video Driver firmware
 
 Package: base-files
-Version: 1-26.11.28
+Version: 1-26.11.29
 Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, fstools, fwtool, procd, busybox
 Provides: base-files-any
 License: GPL-2.0
 Section: base
 Architecture: x86_64
-Installed-Size: 30914908
-Filename: base-files_1-26.11.28_x86_64.ipk
-Size: 30895516
-SHA256sum: 7f9cf3fff90b1ec6d822d1cc6495596cae7fc256085cad9d223475119c6053c3
+Installed-Size: 30917381
+Filename: base-files_1-26.11.29_x86_64.ipk
+Size: 30897341
+SHA256sum: ebb6e0af0e466fce20ca0a4ddc39b1aaff1b633cc791fb7d7163795a7d374f37
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -30,10 +30,10 @@ Provides: block-mount-any
 License: GPL-2.0
 Section: base
 Architecture: x86_64
-Installed-Size: 23816
+Installed-Size: 23815
 Filename: block-mount_2026-07-25-2aa16407-1_x86_64.ipk
-Size: 24569
-SHA256sum: f54c4ededb5fa12dbbeab74a4c1527cd9137a8e41da2f0bd21bb461c6ce3c3ee
+Size: 24566
+SHA256sum: eef131bcf5e0dec01fcc2bca9959b8eced55e9facce3a1246e166f63041c202d
 Description:  Block device mounting and checking
 
 Package: bnx2-firmware
@@ -42,10 +42,10 @@ Depends: libc
 Provides: bnx2-firmware-any
 Section: firmware
 Architecture: x86_64
-Installed-Size: 105165
+Installed-Size: 105168
 Filename: bnx2-firmware_20260910-2_x86_64.ipk
-Size: 105838
-SHA256sum: 16e2276793befe6fabd84683871aa64081df6d15fa79caaf539991295aed42a2
+Size: 105847
+SHA256sum: 2f96d60f2a31101559a46fb15850766cc0fee9c916cfd80c1fa6efcf7c9099d3
 Description:  Broadcom BCM5706/5708/5709/5716 firmware
 
 Package: bnx2x-firmware
@@ -54,10 +54,10 @@ Depends: libc
 Provides: bnx2x-firmware-any
 Section: firmware
 Architecture: x86_64
-Installed-Size: 2421827
+Installed-Size: 2421831
 Filename: bnx2x-firmware_20260910-2_x86_64.ipk
-Size: 2415536
-SHA256sum: da43d654f0e73f47028f3a8e83a97725a665f266cb622f126bcce3826c3bfbb6
+Size: 2415510
+SHA256sum: 095685bc530236aa20c6daacf451a29cd4228582c896a90ffa5dc7af1f3b6680
 Description:  =QLogic 5771x/578xx firmware
 
 Package: dropbear
@@ -69,10 +69,10 @@ License: MIT
 Section: net
 CPE-ID: cpe:/a:dropbear_ssh_project:dropbear_ssh
 Architecture: x86_64
-Installed-Size: 152976
+Installed-Size: 152977
 Filename: dropbear_2026.94-1_x86_64.ipk
-Size: 153921
-SHA256sum: 9cf9a2a2a69d2813d1f73f4f27d1a74aff3e5d8bb0bd533da2d075654740a019
+Size: 153929
+SHA256sum: cd503b646c37cd0f82a4c3d78affe918b435a99b31deed86748994527d2330c4
 Description:  A small SSH2 server/client designed for small memory environments.
 
 Package: fstools
@@ -82,10 +82,10 @@ Provides: fstools-any
 License: GPL-2.0
 Section: base
 Architecture: x86_64
-Installed-Size: 19127
+Installed-Size: 19124
 Filename: fstools_2026-07-25-2aa16407-1_x86_64.ipk
 Size: 19859
-SHA256sum: 519f8ce35e2683fc47b6035c2bb6ed167825cedc7a5670bc388857f940f30d4f
+SHA256sum: 75c5c99b7ef1543205c3aadd31528ca5a9dd3953f1d23b1ecdba505e183abd01
 Description:  OpenWrt filesystem tools
 
 Package: fwtool
@@ -95,10 +95,10 @@ Provides: fwtool-any
 License: GPL-2.0
 Section: utils
 Architecture: x86_64
-Installed-Size: 4244
+Installed-Size: 4246
 Filename: fwtool_2025-10-03-04cd252e-1_x86_64.ipk
-Size: 5009
-SHA256sum: cda0ff3138d0576fb618868074d2f3d017934e467b24bdf2f594b425f2e0806e
+Size: 5023
+SHA256sum: 54f1e7702531b8df23b0e311aaaad16d4b8829d76aedca8f329478b86729b130
 Description:  Utility for appending and extracting firmware metadata and signatures
 
 Package: grub2-bios-setup
@@ -109,10 +109,10 @@ License: GPL-3.0-or-later
 Section: utils
 CPE-ID: cpe:/a:gnu:grub2
 Architecture: x86_64
-Installed-Size: 437764
+Installed-Size: 437763
 Filename: grub2-bios-setup_2.12-1_x86_64.ipk
 Size: 436773
-SHA256sum: c52e9c771a6dbe17fc724cab6820daf5e8b05b94be1a3636b61195d27c9800dd
+SHA256sum: 070f59c53fc2f9984cf47f88c3fa39bfb1815a100c0824e4ffbf0b96b6e58b4d
 Description:  Set up images to bootable.
 
 Package: grub2-efi
@@ -125,8 +125,8 @@ CPE-ID: cpe:/a:gnu:grub2
 Architecture: x86_64
 Installed-Size: 95
 Filename: grub2-efi_2.12-1_x86_64.ipk
-Size: 819
-SHA256sum: 8182580ea4698739c799b18ac89e54736d56b106d5c1a83aae3690c884db6bd8
+Size: 816
+SHA256sum: 1bd6e229474d5f3323eec4396dc1c3ca9873bbf87ac091b14d8b50957b7e9c5d
 Description:  GRand Unified Bootloader (efi)
 
 Package: grub2
@@ -139,8 +139,8 @@ CPE-ID: cpe:/a:gnu:grub2
 Architecture: x86_64
 Installed-Size: 95
 Filename: grub2_2.12-1_x86_64.ipk
-Size: 813
-SHA256sum: 26a2ec8ad6726acd7a66b6c6b4bf930dd8d410a43f2df5c914e0ffaf73200e57
+Size: 815
+SHA256sum: a1a4f80f69f927aabd80bd778bc2ca1e9f99bec4769639b43043f31d8830e475
 Description:  GRand Unified Bootloader (pc)
 
 Package: i915-firmware-dmc
@@ -149,10 +149,10 @@ Depends: libc
 Provides: i915-firmware-dmc-any
 Section: firmware
 Architecture: x86_64
-Installed-Size: 261132
+Installed-Size: 261148
 Filename: i915-firmware-dmc_20260910-2_x86_64.ipk
-Size: 244431
-SHA256sum: f75bece389945fb4c7cfc95bf5986da1779e88533e51edd6ced56fdede17537c
+Size: 243203
+SHA256sum: 03745f1f4aadc6a427bef96c26cb61d8ff124e36654cb24e1c8c69228024ce67
 Description:  Intel I915 DMC firmware
 
 Package: i915-firmware-gsc
@@ -164,7 +164,7 @@ Architecture: x86_64
 Installed-Size: 758390
 Filename: i915-firmware-gsc_20260910-2_x86_64.ipk
 Size: 758707
-SHA256sum: 3978c4c36e9f68d5cc617d111eb7b3c163ccfab11ac54960bf8219c49de4e63c
+SHA256sum: 580cdac5719589dd9ef8357eac9d56bf5ef030281306f8deebbd3ab56f4340fa
 Description:  Intel I915 GSC firmware
 
 Package: i915-firmware-guc
@@ -173,10 +173,10 @@ Depends: libc
 Provides: i915-firmware-guc-any
 Section: firmware
 Architecture: x86_64
-Installed-Size: 7275061
+Installed-Size: 7275212
 Filename: i915-firmware-guc_20260910-2_x86_64.ipk
-Size: 7263334
-SHA256sum: 79174a031df5bfd55a0701c25746bace4a7bb384b14ea32c7ef534956f252a23
+Size: 7263488
+SHA256sum: 7c852af127e041670982df2d82fcab53d872000666d8eee0579976f541401a06
 Description:  Intel I915 GUC firmware
 
 Package: i915-firmware-huc
@@ -185,10 +185,10 @@ Depends: libc
 Provides: i915-firmware-huc-any
 Section: firmware
 Architecture: x86_64
-Installed-Size: 3138251
+Installed-Size: 3138255
 Filename: i915-firmware-huc_20260910-2_x86_64.ipk
-Size: 3128003
-SHA256sum: dbf39be3613c59789142f2a3c7c557849d7dbcd5558f53de9ab32af045734166
+Size: 3128157
+SHA256sum: c63bd0a273f030b5d87335e28e3ad3b39866457bd41605698e203acfe76a8274
 Description:  Intel I915 HUC firmware
 
 Package: i915-firmware
@@ -199,8 +199,8 @@ Section: firmware
 Architecture: x86_64
 Installed-Size: 95
 Filename: i915-firmware_20260910-2_x86_64.ipk
-Size: 849
-SHA256sum: 3027100b01a5070b4db69602ebfb410c1869c202324f6419037ac37d5b143dff
+Size: 851
+SHA256sum: e2b2b28cfc3a1655c1dccac901d5a301b4765d93824cdca58de736cdda0a617f
 Description:  Intel I915 firmware \(meta package\)
 
 Package: intel-microcode
@@ -210,10 +210,10 @@ Provides: intel-microcode-any
 Section: firmware
 CPE-ID: cpe:/a:intel:microcode
 Architecture: x86_64
-Installed-Size: 21803431
+Installed-Size: 21803530
 Filename: intel-microcode_20260227-1_x86_64.ipk
-Size: 21807060
-SHA256sum: 0da4af1875598aae32a5e169ced501d365bdac5faee2cfb72c50c8d4df075e0a
+Size: 21807161
+SHA256sum: d6cc906144354add37333ad6fca0e1b3311d8a3d1251aa3f1ae075327f9b515f
 Description:  Intel x86 CPU microcode
 
 Package: ip6tables-extra
@@ -224,10 +224,10 @@ License: GPL-2.0
 Section: net
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 12625
+Installed-Size: 12626
 Filename: ip6tables-extra_1.8.7-2_x86_64.ipk
-Size: 13264
-SHA256sum: 9253808c8920b0b541084a9897608ca7bfc93a3c8bf43fd3b38a70f2de9b312d
+Size: 13262
+SHA256sum: 07b8d867095d564843df2220900691f7692f139d1bb478963fa09040c12fe5d2
 Description:  IPv6 header matching modules
 
 Package: ip6tables-mod-nat
@@ -240,8 +240,8 @@ CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
 Installed-Size: 1752
 Filename: ip6tables-mod-nat_1.8.7-2_x86_64.ipk
-Size: 2513
-SHA256sum: f3129e90f7374e9d59c35eece7eaea57414a40701252f439dc9d540c7b718c5b
+Size: 2514
+SHA256sum: abf939a5fe952023dbd70ae53c4a1b6d6e568fb821c0a611ef84b3add3a15afa
 Description:  iptables extensions for IPv6-NAT targets.
 
 Package: ip6tables
@@ -254,8 +254,8 @@ CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
 Installed-Size: 210
 Filename: ip6tables_1.8.7-2_x86_64.ipk
-Size: 966
-SHA256sum: 03d5ede08a8877bfdcedb12ebcb6f220bf37532957385319728db7a3647df3c7
+Size: 967
+SHA256sum: ecaecd3a2d42c8447ea1598e02c36f22d105fc430b56b7a2f0998f4a00b3d652
 Description:  IPv6 firewall administration tool
 
 Package: iptables-mod-conntrack-extra
@@ -266,10 +266,10 @@ License: GPL-2.0
 Section: net
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 13976
+Installed-Size: 13974
 Filename: iptables-mod-conntrack-extra_1.8.7-2_x86_64.ipk
-Size: 14687
-SHA256sum: e5f6b5cfc4012f637a968b1e4520ad8b1af8e8dade8feb23cef3848a832c790f
+Size: 14696
+SHA256sum: 844a7d7e2a57928f3828c8cd57bb479c4c9f0cfb54d7b300165a367dd606c6b0
 Description:  Extra iptables extensions for connection tracking.
  
  Matches:
@@ -291,10 +291,10 @@ License: GPL-2.0
 Section: net
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 11210
+Installed-Size: 11208
 Filename: iptables-mod-extra_1.8.7-2_x86_64.ipk
-Size: 11912
-SHA256sum: 5d46a21646f3932270ede1b758b491bce2ffb6d10ce61b54e0281d94b6da7697
+Size: 11920
+SHA256sum: 2867e325ad58b60145cb205213f6d6016af1a8c2ea61b41f2f97981274b901da
 Description:  Other extra iptables extensions.
  
  Matches:
@@ -313,10 +313,10 @@ License: GPL-2.0
 Section: net
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 16842
+Installed-Size: 16837
 Filename: iptables-mod-ipopt_1.8.7-2_x86_64.ipk
-Size: 17421
-SHA256sum: 1428b1477127ccd914da2747ff8a6ba8f4240b2e8738ad9af4fb832975c5d073
+Size: 17424
+SHA256sum: f0fea284bf463113cd3b82cd4763f859e85d666ce30be4c9ba1db9ca2f2dcd19
 Description:  iptables extensions for matching/changing IP packet options.
  
  Matches:
@@ -343,10 +343,10 @@ License: GPL-2.0
 Section: net
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 2069
+Installed-Size: 2063
 Filename: iptables-mod-tproxy_1.8.7-2_x86_64.ipk
-Size: 2834
-SHA256sum: 7267d90c036c5cde3fb998735e861b37eda863bc1682372f4b4f469fd86c149f
+Size: 2833
+SHA256sum: 327f26385e74bb5b0f9227d5fdd7d32d718d1662faaa031d17b9330718480615
 Description:  Transparent proxy iptables extensions.
  
  Targets:
@@ -363,8 +363,8 @@ CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
 Installed-Size: 29962
 Filename: iptables_1.8.7-2_x86_64.ipk
-Size: 30935
-SHA256sum: cc91fac669b373635cd0de16ba3b3333ea04acabbaae6ddc7872261cbbc876b9
+Size: 30932
+SHA256sum: 645afa3d7e24becaae730fd306bfe6ac2bc3e07dc7c0a3a2795a6353045370b6
 Description:  IP firewall administration tool.
  
  Matches:
@@ -410,10 +410,10 @@ Provides: iwinfo-any
 License: GPL-2.0
 Section: utils
 Architecture: x86_64
-Installed-Size: 7973
+Installed-Size: 7972
 Filename: iwinfo_2026-05-26-66bdd1a0-1_x86_64.ipk
-Size: 8771
-SHA256sum: 7a4f61e37ea401b8584c3ec4e347e3df6959627daf72c35c1652354e137935f2
+Size: 8766
+SHA256sum: c86f3523b28a535b9ad9c0e34ba2ae8e5e3020aeae5bcb8992797ceb71216c2c
 Description:  Command line frontend for the wireless information library.
 
 Package: kmod-8139cp
@@ -423,10 +423,10 @@ Provides: kmod-8139cp-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 16145
+Installed-Size: 16144
 Filename: kmod-8139cp_6.18.65-1_x86_64.ipk
-Size: 16879
-SHA256sum: 7a8e675c3f0181cc1d32942f4b1cab1ea180232e13e0ce981a81e3dd5e82f94d
+Size: 16864
+SHA256sum: 45199ed5f46930f00da89f7da49f71ace7ac3290b53e00ff4065ac0758df224b
 Description:  Kernel module for RealTek RTL-8139C+ PCI Fast Ethernet adapters
 
 Package: kmod-8139too
@@ -436,10 +436,10 @@ Provides: kmod-8139too-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 16188
+Installed-Size: 16182
 Filename: kmod-8139too_6.18.65-1_x86_64.ipk
-Size: 16882
-SHA256sum: 738e179d75cc5b51ff84a49a5ba2a91bc953939c20d46a20a794ccbc8eee7d2e
+Size: 16881
+SHA256sum: 0e91c3e5986b6bf324fbf0981f0d98199ba702fbafc2a3f1652196422968baf9
 Description:  Kernel modules for RealTek RTL-8139 PCI Fast Ethernet adapters
 
 Package: kmod-acpi-video
@@ -449,10 +449,10 @@ Provides: kmod-acpi-video-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 27665
+Installed-Size: 27660
 Filename: kmod-acpi-video_6.18.65-1_x86_64.ipk
-Size: 28361
-SHA256sum: f75aeff2b695bea61fbcb74ce2c7d74aed6cab17647f163fcbc6710a2fd6e086
+Size: 28357
+SHA256sum: 696e9c0913736af01e702c7a82e839520096f37299d291bd9e7f3aac71ae69ee
 Description:  Kernel support for integrated graphics devices.
 
 Package: kmod-amazon-ena
@@ -462,10 +462,10 @@ Provides: kmod-amazon-ena-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 69691
+Installed-Size: 69688
 Filename: kmod-amazon-ena_6.18.65-1_x86_64.ipk
-Size: 69937
-SHA256sum: e49adbe5028ab96a23a7efe93366128c6ff09be773e542983b0913112dda39cd
+Size: 69956
+SHA256sum: 4c3fe30b0f2ce01cd1908438a8d639a020700383870cf69e78e0f37dc68db67e
 Description:  This driver supports Elastic Network Adapter (ENA)
  used by Amazon AWS T3 (2018) and later instances.
 
@@ -476,10 +476,10 @@ Provides: kmod-amd-xgbe-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 88572
+Installed-Size: 88568
 Filename: kmod-amd-xgbe_6.18.65-1_x86_64.ipk
-Size: 87411
-SHA256sum: 02c0b977146d68569e555e67e220a8a953847850c1ae4cf4bd42946decba8156
+Size: 87380
+SHA256sum: 1557d6931c979a23355f51d4c4e273630c73c3f30b249d7e84ad017dcd1dc6e8
 Description:  Kernel modules for AMD 10GbE Ethernet device on an AMD SoC.
 
 Package: kmod-asn1-decoder
@@ -489,10 +489,10 @@ Provides: kmod-asn1-decoder-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3582
+Installed-Size: 3579
 Filename: kmod-asn1-decoder_6.18.65-1_x86_64.ipk
-Size: 4302
-SHA256sum: e7e07441f47d529266a44be083013ae6d7bea6cc732dbf8953bcf63012950b26
+Size: 4298
+SHA256sum: e77304ccf96909bd9a74ccb292417e2414ffd4cdad8e7f4b2a9fa05bc03ed286
 Description:  Simple ASN1 decoder
 
 Package: kmod-ata-ahci
@@ -505,7 +505,7 @@ Architecture: x86_64
 Installed-Size: 228
 Filename: kmod-ata-ahci_6.18.65-1_x86_64.ipk
 Size: 979
-SHA256sum: 83700a6729bd475e395a2b0457c53870de58ae951472d22285e3796c56f1ca7f
+SHA256sum: ff431ab3b2bbf19bcf8c0d623e4453089679f5d86e750c4114938675a103a51d
 Description:  Support for AHCI Serial ATA controllers
 
 Package: kmod-ata-core
@@ -517,8 +517,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-ata-core_6.18.65-1_x86_64.ipk
-Size: 837
-SHA256sum: 6cebb80f93ba03a2d161850aee9a75c4815eade013929ec4638822d6a0f6f0cb
+Size: 838
+SHA256sum: cc4b2a6ff5910aa8237f7a4ef7353aa59247af30dfe6c80a116a69eca3173e92
 Description:  Serial and Parallel ATA support
 
 Package: kmod-atlantic
@@ -528,10 +528,10 @@ Provides: kmod-atlantic-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 129349
+Installed-Size: 129350
 Filename: kmod-atlantic_6.18.65-1_x86_64.ipk
-Size: 127108
-SHA256sum: 752ac78adc64cba328309d116fc5eebfc891c46d1dd424df8fb1a310a4a59c42
+Size: 127091
+SHA256sum: 5165cf2534c053b77bdcc230a6a5004aad14a8e6bfa31c6467d5ac0ed418696f
 Description:  Kernel modules for Aquantia AQtion 10Gbps Ethernet NIC
 
 Package: kmod-backlight
@@ -543,8 +543,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 186
 Filename: kmod-backlight_6.18.65-1_x86_64.ipk
-Size: 931
-SHA256sum: c2f58974a21dad11a72d48cf11e274402e9f66833a2d04b285b080f5e88bde25
+Size: 928
+SHA256sum: f72f212846c251015bb5522ab036ee8f552c497edfbb8c1ca5662a1db66d36a9
 Description:  Kernel module for Backlight support.
 
 Package: kmod-block2mtd
@@ -556,8 +556,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-block2mtd_6.18.65-1_x86_64.ipk
-Size: 833
-SHA256sum: 2ac6862a41b59f4a485bb0485d5c8b2dcbe87f93159ed6dc660bd2feaf63287a
+Size: 829
+SHA256sum: ab3b69b9f8d284bacb52e08673c6bb3eafdc377035f34bf3e45487024e37e93d
 Description:  Block device MTD emulation
 
 Package: kmod-bnx2
@@ -567,10 +567,10 @@ Provides: kmod-bnx2-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 53786
+Installed-Size: 53783
 Filename: kmod-bnx2_6.18.65-1_x86_64.ipk
-Size: 54158
-SHA256sum: 169e767d6c57c2d152daa9ae01bfb8a653eda944f601317af6611f5357bc2f5c
+Size: 54161
+SHA256sum: 3828631f1d96b4dca9f10637dabee82473d5cc3cd3d9538a413aa296e0ffe176
 Description:  Kernel module for the BCM5706/5708/5709/5716 ethernet adapter
 
 Package: kmod-bnx2x
@@ -580,10 +580,10 @@ Provides: kmod-bnx2x-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 402583
+Installed-Size: 402577
 Filename: kmod-bnx2x_6.18.65-1_x86_64.ipk
-Size: 395703
-SHA256sum: 750f63eca4a7241ddee64a58e6aeadabe82ceb21f5584293bd3c30702553ba4a
+Size: 395658
+SHA256sum: 9b4bce05b07aa2bb185e642a663f1bd13784e0c17075f12373db2e376ec49e24
 Description:  QLogic BCM57710/57711/57711E/57712/57712_MF/57800/57800_MF/57810/57810_MF/57840/57840_MF Driver
 
 Package: kmod-br-netfilter
@@ -593,10 +593,10 @@ Provides: kmod-br-netfilter-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12076
+Installed-Size: 12071
 Filename: kmod-br-netfilter_6.18.65-1_x86_64.ipk
-Size: 12835
-SHA256sum: 3049d309f51e777967f1706e1c9650b33fd0b82e3ced8838e310d19cb5c2af2d
+Size: 12825
+SHA256sum: f12e8df386f2c84ef000914df55405cab381cba7cfc39dbf1d2d1aefa6271748
 Description:  Bridge netfilter support modules
 
 Package: kmod-button-hotplug
@@ -606,10 +606,10 @@ Provides: kmod-button-hotplug-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3648
+Installed-Size: 3645
 Filename: kmod-button-hotplug_6.18.65-3_x86_64.ipk
-Size: 4476
-SHA256sum: b713f2579fc21c576168ee43cdbab4a5fb364feb585b5e90c92320650c9cb873
+Size: 4474
+SHA256sum: f8bca5fac88d1e5f2b767ca4f9e54c91df0b5682293384cf1d9cf7db5910c38e
 Description:  Kernel module to generate button uevent-s from input subsystem events.
  If your device uses GPIO buttons, see gpio-button-hotplug.
 
@@ -620,10 +620,10 @@ Provides: kmod-cec-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 31426
+Installed-Size: 31423
 Filename: kmod-cec-core_6.18.65-1_x86_64.ipk
-Size: 32055
-SHA256sum: 2b374e8d846f621e398137f5c383af371415aa2eb0c4d029c71766b9137f6405
+Size: 32059
+SHA256sum: 557a25e510e239e29cbb744c57d95b996dedfb2cc1052880e067f409c815c462
 Description:  CEC framework.
 
 Package: kmod-cfg80211
@@ -633,10 +633,10 @@ Provides: kmod-cfg80211-any
 License: GPL-2.0-only
 Section: kernel
 Architecture: x86_64
-Installed-Size: 461074
+Installed-Size: 461132
 Filename: kmod-cfg80211_6.18.65+6.18.39-7_x86_64.ipk
-Size: 449489
-SHA256sum: a535fef381057dd9dba348c39576d93a6256abc9ce74f42bc7f98f21e9341258
+Size: 449392
+SHA256sum: 50c504000f63819022340ad0f2892d412f3486e79776d0840640dd00c9fc5fab
 Description:  cfg80211 is the Linux wireless LAN (802.11) configuration API.
 
 Package: kmod-crypto-acompress
@@ -646,10 +646,10 @@ Provides: kmod-crypto-acompress-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 194
+Installed-Size: 193
 Filename: kmod-crypto-acompress_6.18.65-1_x86_64.ipk
-Size: 938
-SHA256sum: cfa85a31933f4aa3442c06a4661a42516de045491a6813a59cc45e4c7652bd65
+Size: 939
+SHA256sum: 5020a7ec479f947e5349e5df9862c814ad57c17d6a1722f4dc0ac6af14ffd28f
 Description:  Asynchronous Compression operations
 
 Package: kmod-crypto-aead
@@ -661,8 +661,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 228
 Filename: kmod-crypto-aead_6.18.65-1_x86_64.ipk
-Size: 970
-SHA256sum: 19c8851f703fe0b116822ce67e55af4d55290ae6b6b7c6dea1a4f987957bed59
+Size: 971
+SHA256sum: 4f8e34d5cd3ec83a0342d52b8a6a4ead7e9950bfae2cd37f111214214f056232
 Description:  CryptoAPI AEAD support
 
 Package: kmod-crypto-arc4
@@ -672,10 +672,10 @@ Provides: kmod-crypto-arc4-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1768
+Installed-Size: 1766
 Filename: kmod-crypto-arc4_6.18.65-1_x86_64.ipk
-Size: 2505
-SHA256sum: 4ac1ae3579ff524fd128b1775529e8e8fcdf522cbdf534913d2dedba2559909f
+Size: 2509
+SHA256sum: 2cd7175deec95fbeed33da8e13a0d5dc49d6009baf76074ef91a30aeae670ab3
 Description:  ARC4 cipher CryptoAPI module
 
 Package: kmod-crypto-authenc
@@ -685,10 +685,10 @@ Provides: kmod-crypto-authenc-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7333
+Installed-Size: 7330
 Filename: kmod-crypto-authenc_6.18.65-1_x86_64.ipk
-Size: 8113
-SHA256sum: b1921537ce61bbd68de34b6632fdcd7e1c30c4088ae5fd737169d93814b5066c
+Size: 8108
+SHA256sum: 59b24dfd237a7f806f808f394565f492396af030c8ba750217117da00d6c6f92
 Description:  Combined mode wrapper for IPsec
 
 Package: kmod-crypto-blake2b
@@ -698,10 +698,10 @@ Provides: kmod-crypto-blake2b-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5897
+Installed-Size: 5898
 Filename: kmod-crypto-blake2b_6.18.65-1_x86_64.ipk
-Size: 6663
-SHA256sum: a24fe5a6569e1e5163b246ab768d7642b770f3035143737f0621c39003b88a2d
+Size: 6659
+SHA256sum: 94709895e78372fe5a026addaf1a4f90277d53d7efce601133c9db3f708a2c56
 Description:  Support for BLAKE2b cryptographic hash function (RFC 7693)
 
 Package: kmod-crypto-cbc
@@ -711,10 +711,10 @@ Provides: kmod-crypto-cbc-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2247
+Installed-Size: 2246
 Filename: kmod-crypto-cbc_6.18.65-1_x86_64.ipk
-Size: 3001
-SHA256sum: 7d37526af89dc28d3dc73dc452785b270052a21c299066674b49ae2d4b9f6b58
+Size: 3006
+SHA256sum: c8970d8faf7e9acdc5aabc490fdd4dfba809f762a4ffc6ba2e51c58e9beb7f1f
 Description:  Cipher Block Chaining CryptoAPI module
 
 Package: kmod-crypto-ccm
@@ -727,7 +727,7 @@ Architecture: x86_64
 Installed-Size: 184
 Filename: kmod-crypto-ccm_6.18.65-1_x86_64.ipk
 Size: 949
-SHA256sum: ce353bc58b9777e99cc26070b3851edda014e0baf2b8e1aef19c2b66592df86c
+SHA256sum: 9e735c7467c43a17862a984ce51626adc49f19c4d9405d9cd8c5734915a004a0
 Description:  Support for Counter with CBC MAC (CCM)
 
 Package: kmod-crypto-chacha20poly1305
@@ -737,10 +737,10 @@ Provides: kmod-crypto-chacha20poly1305-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5074
+Installed-Size: 5073
 Filename: kmod-crypto-chacha20poly1305_6.18.65-1_x86_64.ipk
-Size: 5852
-SHA256sum: b1237dc53eb4c47715e50c6ffdd87875b24cfab40eb962d8a30a3ff604df7610
+Size: 5845
+SHA256sum: efb09970b3ee97eb448938f678f3ffc992923c0dd9e50ce50bd918f0b436f707
 Description:  ChaCha20-Poly1305 AEAD support, RFC7539 (used by strongSwan IPsec VPN)
 
 Package: kmod-crypto-cmac
@@ -750,10 +750,10 @@ Provides: kmod-crypto-cmac-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2731
+Installed-Size: 2727
 Filename: kmod-crypto-cmac_6.18.65-1_x86_64.ipk
-Size: 3514
-SHA256sum: e4eba58eb7c4f7defcac1d303322ed6c12a7f6e6d8f36cd62e04a0cde7a949ed
+Size: 3512
+SHA256sum: cf7be685bc1e41773f4cb8071fbb091cc0ba469b5da570a7c0cf8af1f9c95b34
 Description:  Support for Cipher-based Message Authentication Code (CMAC)
 
 Package: kmod-crypto-crc32
@@ -763,10 +763,10 @@ Provides: kmod-crypto-crc32-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 234
+Installed-Size: 235
 Filename: kmod-crypto-crc32_6.18.65-1_x86_64.ipk
-Size: 973
-SHA256sum: 519861368eced9c1434b181d2bb2a9a71667a60f47506589bd0c1421373612a6
+Size: 972
+SHA256sum: 696c0839944b12165ecee6427118cacaf8a74533be23fd67c5437788add16771
 Description:  CRC32 CRC module
 
 Package: kmod-crypto-crc32c
@@ -776,10 +776,10 @@ Provides: kmod-crypto-crc32c-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 234
+Installed-Size: 235
 Filename: kmod-crypto-crc32c_6.18.65-1_x86_64.ipk
-Size: 971
-SHA256sum: 34cf5d48ccfe0ee88713bf23fb14edf1714ce54e1db659300f3a8d766529a39c
+Size: 974
+SHA256sum: 9660fba71a040658a7c1a96a227e6f05d0f6abff61180dbb8c3635f5d520cdb5
 Description:  CRC32c CRC module
 
 Package: kmod-crypto-ctr
@@ -791,8 +791,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 183
 Filename: kmod-crypto-ctr_6.18.65-1_x86_64.ipk
-Size: 936
-SHA256sum: f6698f3719b1bdc820b64f5f064316bdb863f498bfc8803d9be4f06be9d77d49
+Size: 935
+SHA256sum: 46cca8ad36947f4230b580618b23941ea7bd551b062729f07280b730d4d0c0c6
 Description:  Counter Mode CryptoAPI module
 
 Package: kmod-crypto-deflate
@@ -802,10 +802,10 @@ Provides: kmod-crypto-deflate-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2539
+Installed-Size: 2535
 Filename: kmod-crypto-deflate_6.18.65-1_x86_64.ipk
-Size: 3309
-SHA256sum: 3f241276f5d8ceb92d32bdfedc33dfe2c403e7fbdf64b4bcb57444a93d213a75
+Size: 3305
+SHA256sum: 2af05fb04cb6e67837a42cbb839b9f7846caf8156e465a8d7c106b7ea9be4eb6
 Description:  Deflate compression CryptoAPI module
 
 Package: kmod-crypto-des
@@ -815,10 +815,10 @@ Provides: kmod-crypto-des-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 9521
+Installed-Size: 9513
 Filename: kmod-crypto-des_6.18.65-1_x86_64.ipk
-Size: 10015
-SHA256sum: 5a599c4f4f4b3190f0778c04b7bd4ba85914a97a2a701786e83705a6d8a84864
+Size: 10007
+SHA256sum: 501e1b073ed43f874c21cea547e420d1f45af2ea0a028b2c5f6fc98a1a4635b9
 Description:  DES/3DES cipher CryptoAPI module
 
 Package: kmod-crypto-ecb
@@ -830,8 +830,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 183
 Filename: kmod-crypto-ecb_6.18.65-1_x86_64.ipk
-Size: 938
-SHA256sum: 2629993585df7d6a7fb19b1f5420006a4aaf30871265e8712a465aeffddd09d4
+Size: 935
+SHA256sum: da9422457da5843a6b7e0d18ff601cc5a925de19482f8f6651060b0733c55fbf
 Description:  Electronic CodeBook CryptoAPI module
 
 Package: kmod-crypto-echainiv
@@ -841,10 +841,10 @@ Provides: kmod-crypto-echainiv-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2106
+Installed-Size: 2104
 Filename: kmod-crypto-echainiv_6.18.65-1_x86_64.ipk
-Size: 2852
-SHA256sum: 47e567de0c866d48d808b46daf74dcc26031238f8addec26f9b35d22f30c177e
+Size: 2847
+SHA256sum: 99999c4735ac353d5d61fc2a16f5d5712551c74dd21839f11b166ca17d2b970b
 Description:  Encrypted Chain IV Generator
 
 Package: kmod-crypto-gcm
@@ -854,10 +854,10 @@ Provides: kmod-crypto-gcm-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 184
+Installed-Size: 185
 Filename: kmod-crypto-gcm_6.18.65-1_x86_64.ipk
-Size: 941
-SHA256sum: 9c69406d86bec66192b4c0ff51d8b1e90c00eac6cb615736b09f54fe6d2b391a
+Size: 938
+SHA256sum: c5d39de6f664d0bd492524d12c7a71bea5912fe1bd7e7a5fa01af3f90e1140bc
 Description:  GCM/GMAC CryptoAPI module
 
 Package: kmod-crypto-geniv
@@ -867,10 +867,10 @@ Provides: kmod-crypto-geniv-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2336
+Installed-Size: 2332
 Filename: kmod-crypto-geniv_6.18.65-1_x86_64.ipk
-Size: 3090
-SHA256sum: 42527e5a115b434e2aca1cfea7998dbfc04016eaf0948e9e312fc9c16742bb0a
+Size: 3081
+SHA256sum: 59d28f6eecf2bd841d375f11692382a4c3aa2277d27b203a653c28999b4fff7b
 Description:  CryptoAPI Shared IV generator
 
 Package: kmod-crypto-gf128
@@ -882,8 +882,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 189
 Filename: kmod-crypto-gf128_6.18.65-1_x86_64.ipk
-Size: 949
-SHA256sum: aadd6d07712c8f3dbe041d7e0ba6096b4ea1ef64285b1482c6b0090f4911079f
+Size: 943
+SHA256sum: bdb8ffd7d2a2d82e44cfaea2fcd6a6403d1c809396510c9ebbe79a677eedebfe
 Description:  GF(2^128) multiplication functions CryptoAPI module
 
 Package: kmod-crypto-ghash
@@ -893,10 +893,10 @@ Provides: kmod-crypto-ghash-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 195
+Installed-Size: 194
 Filename: kmod-crypto-ghash_6.18.65-1_x86_64.ipk
-Size: 948
-SHA256sum: dfd8800dcd3b220e432c0144e0335f6c43da4f1fcf4954f9fe4a3b4e49b0e767
+Size: 941
+SHA256sum: 70da08814f6542bb4b4fbe42158c50adf7645c32fc694a6113f6656ede2fffda
 Description:  GHASH digest CryptoAPI module
 
 Package: kmod-crypto-hash
@@ -906,10 +906,10 @@ Provides: kmod-crypto-hash-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 234
+Installed-Size: 233
 Filename: kmod-crypto-hash_6.18.65-1_x86_64.ipk
 Size: 974
-SHA256sum: 3af8cbbeb847b953c1a873d522ece0802c5e431694192cda795793a03100cef3
+SHA256sum: 52ed74303b584b7853ddb6930a66d615405d53b141cf68881cf5e79a84e1af56
 Description:  CryptoAPI hash support
 
 Package: kmod-crypto-hmac
@@ -919,10 +919,10 @@ Provides: kmod-crypto-hmac-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5225
+Installed-Size: 5222
 Filename: kmod-crypto-hmac_6.18.65-1_x86_64.ipk
-Size: 5971
-SHA256sum: 1f79f4b34649841ff2e149e6566fe444240b1b4c8242517ff3de7c5ea736a01f
+Size: 5957
+SHA256sum: 51c7e50acecb4a5b83cab3ce7895ff5423acfb6a959b292d3302a4a5d2ce78c8
 Description:  HMAC digest CryptoAPI module
 
 Package: kmod-crypto-kpp
@@ -934,8 +934,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-crypto-kpp_6.18.65-1_x86_64.ipk
-Size: 835
-SHA256sum: b43644fbeedb32dbf9d432c83bec7e4f771c4a29f544aebc2d785504298cff6e
+Size: 836
+SHA256sum: de6a7ac8f4673aff1c35c3c9e5b04b0ba887346cf4a471071395b3f2a5dc2d53
 Description:  Key-agreement Protocol Primitives
 
 Package: kmod-crypto-lib-chacha20
@@ -945,10 +945,10 @@ Provides: kmod-crypto-lib-chacha20-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7241
+Installed-Size: 7240
 Filename: kmod-crypto-lib-chacha20_6.18.65-1_x86_64.ipk
-Size: 8006
-SHA256sum: 6832a1aa587640cc286a6af7ddce9287075288a633e44369ab5fcf5dabc41374
+Size: 8001
+SHA256sum: 507db1c7a7362ae2dcc3be31d2d86ed1c1ef1e3f59934b7dc387c17ce60b481c
 Description:  ChaCha library interface
 
 Package: kmod-crypto-lib-chacha20poly1305
@@ -958,10 +958,10 @@ Provides: kmod-crypto-lib-chacha20poly1305-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4768
+Installed-Size: 4767
 Filename: kmod-crypto-lib-chacha20poly1305_6.18.65-1_x86_64.ipk
-Size: 5568
-SHA256sum: f99b97abe0e8ab8cfb6fbe6e47a80419edcb5e6fa0b843eca4f747d79801692d
+Size: 5562
+SHA256sum: 1c484266ad5cbf689f2209c47fdb9d454c9cdc6ffdbb99348be847c7c73a3551
 Description:  ChaCha20-Poly1305 AEAD support (8-byte nonce library version)
 
 Package: kmod-crypto-lib-curve25519
@@ -973,8 +973,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 26531
 Filename: kmod-crypto-lib-curve25519_6.18.65-1_x86_64.ipk
-Size: 27290
-SHA256sum: 94ba68bdf612660f8615a2283678eecec79380259193492fb1845c3690504fa9
+Size: 27288
+SHA256sum: cc47dd396e572a72fb4b3cb5397e35a25f6e16abbe5aa56235d36fa3bce14473
 Description:  Curve25519 scalar multiplication library
 
 Package: kmod-crypto-lib-poly1305
@@ -984,10 +984,10 @@ Provides: kmod-crypto-lib-poly1305-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 8080
+Installed-Size: 8081
 Filename: kmod-crypto-lib-poly1305_6.18.65-1_x86_64.ipk
-Size: 8868
-SHA256sum: 18ee0160fd08a9f3867aea7be1609897f0c0f0658956bd4a5c969708f74d3ff9
+Size: 8872
+SHA256sum: 0514c605b6182a1c54b0ee71c4c444ca80586cb3e49bac131bde0078f5cf718d
 Description:  Poly1305 library interface
 
 Package: kmod-crypto-manager
@@ -997,10 +997,10 @@ Provides: kmod-crypto-manager-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 234
+Installed-Size: 237
 Filename: kmod-crypto-manager_6.18.65-1_x86_64.ipk
-Size: 977
-SHA256sum: 7a030ad2e04ad74ba7ad24e3f176693bf57ca32576bb599ba3382e5401549965
+Size: 983
+SHA256sum: 339383e3e8c5ab254501f3880c14c02a985a698d9381e7ec8419df975bb3d509
 Description:  CryptoAPI algorithm manager
 
 Package: kmod-crypto-md5
@@ -1010,10 +1010,10 @@ Provides: kmod-crypto-md5-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7266
+Installed-Size: 7264
 Filename: kmod-crypto-md5_6.18.65-1_x86_64.ipk
-Size: 8034
-SHA256sum: ff147c790f98f98b0f997de5d81784c98f4f92d96700ea817eef9d29f406ba1d
+Size: 8040
+SHA256sum: ca1231fcefbf2fe4eac7e5b2f9681c3f7e8bcaf44e6ed57eb29d3f56baebae82
 Description:  MD5 digest CryptoAPI module
 
 Package: kmod-crypto-null
@@ -1025,8 +1025,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 189
 Filename: kmod-crypto-null_6.18.65-1_x86_64.ipk
-Size: 937
-SHA256sum: 0d2460e0a2d8485ae611744b5a1954a247361f087a6dbc5c31b891fc30f865bf
+Size: 932
+SHA256sum: 1a20d9e5c716b68f12f9b5207b41e4db3a25aeae7d9ca15870daeb5f87f65acf
 Description:  Null CryptoAPI module
 
 Package: kmod-crypto-rng
@@ -1036,10 +1036,10 @@ Provides: kmod-crypto-rng-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12885
+Installed-Size: 12881
 Filename: kmod-crypto-rng_6.18.65-1_x86_64.ipk
-Size: 13656
-SHA256sum: d52dd2700449fe4b78b366ab1199dde91436bbc581a900584b913e71fb2f8181
+Size: 13648
+SHA256sum: b3ad1a795573c1139ad8c82edcb75a3ec2b36ec68ae24c102e080b96c0878e2d
 Description:  CryptoAPI random number generation
 
 Package: kmod-crypto-seqiv
@@ -1049,10 +1049,10 @@ Provides: kmod-crypto-seqiv-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2368
+Installed-Size: 2365
 Filename: kmod-crypto-seqiv_6.18.65-1_x86_64.ipk
-Size: 3134
-SHA256sum: 6b640c0a9231b802f96e2c4d4f79549ee091a400a3339a35fe6dde888b082f43
+Size: 3127
+SHA256sum: 622508fa36978f79bcd6feb5f49eed6b17835f05e9414fc99f4e8a53554edc38
 Description:  CryptoAPI Sequence Number IV Generator
 
 Package: kmod-crypto-sha1
@@ -1062,10 +1062,10 @@ Provides: kmod-crypto-sha1-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2813
+Installed-Size: 2812
 Filename: kmod-crypto-sha1_6.18.65-1_x86_64.ipk
-Size: 3570
-SHA256sum: abaddb4bd0d1dd7cceb2bd1755de9015fa8104949ee21be32ed047e8972bd05b
+Size: 3577
+SHA256sum: f10509674655b0603b48c3922241bcd5eadc95d8d0fd5ed9a1ba7d333b088442
 Description:  SHA1 digest CryptoAPI module
 
 Package: kmod-crypto-sha256
@@ -1075,10 +1075,10 @@ Provides: kmod-crypto-sha256-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3644
+Installed-Size: 3642
 Filename: kmod-crypto-sha256_6.18.65-1_x86_64.ipk
-Size: 4369
-SHA256sum: 64f79cf9fc994c33aa45963b7475ecbac21507c01962adb3d0ad6d088a77fab3
+Size: 4376
+SHA256sum: 5ebde5a9b23b2a24b7f9f6e2e4b7f581ad2fc7cedce2679dd4b228974a904ef4
 Description:  SHA224 SHA256 digest CryptoAPI module
 
 Package: kmod-crypto-sha3
@@ -1088,10 +1088,10 @@ Provides: kmod-crypto-sha3-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3103
+Installed-Size: 3098
 Filename: kmod-crypto-sha3_6.18.65-1_x86_64.ipk
-Size: 3862
-SHA256sum: 5f7444830356ae6b1437a0c15b4850b5cb15206c5082472131f16cc899631ac4
+Size: 3852
+SHA256sum: f378263d21e76e1149b4d1a126360585d0bb5667d6992962989afcb60ca95f21
 Description:  SHA3 digest CryptoAPI module
 
 Package: kmod-crypto-sha512
@@ -1103,8 +1103,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 16970
 Filename: kmod-crypto-sha512_6.18.65-1_x86_64.ipk
-Size: 17617
-SHA256sum: e1d82a9a56858ea476d1496f10e5adc54f9f7d5f71a81484be4bfe7f885e9b85
+Size: 17632
+SHA256sum: fd62d1cf9ec5464911214e7e8a586d01ccd1fdbfeac642dba6bf534913c519d1
 Description:  SHA512 digest CryptoAPI module
 
 Package: kmod-crypto-user
@@ -1114,10 +1114,10 @@ Provides: kmod-crypto-user-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 28191
+Installed-Size: 28193
 Filename: kmod-crypto-user_6.18.65-1_x86_64.ipk
-Size: 28869
-SHA256sum: aba9e233e22a0e4410844ec6cdc6572b1eeb5a3984df7ad9bf8b0597fc362c99
+Size: 28859
+SHA256sum: 8f1f1a7e5a864c3531b17f3fe8ea7867621d439129f8407f2b77f9d8a133cda7
 Description:  CryptoAPI userspace interface
 
 Package: kmod-crypto-xxhash
@@ -1127,10 +1127,10 @@ Provides: kmod-crypto-xxhash-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1721
+Installed-Size: 1719
 Filename: kmod-crypto-xxhash_6.18.65-1_x86_64.ipk
-Size: 2480
-SHA256sum: e43b2a963a94beca3c6319fa4214895e70066f9ff48a1c869594852408bbcb0d
+Size: 2466
+SHA256sum: ecfb34d42d8fce5393001ab95ff723d3e9fc28d05e0e9062cc4c61f58e341c19
 Description:  xxHash non-cryptographic hash algorithm
 
 Package: kmod-cryptodev
@@ -1140,10 +1140,10 @@ Provides: kmod-cryptodev-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 25807
+Installed-Size: 25806
 Filename: kmod-cryptodev_6.18.65+1.14-2_x86_64.ipk
-Size: 26614
-SHA256sum: 7bceb3bcdf1e1ea19781a09732dcf8faa8f02b2aec38cba4ced066b77619dd94
+Size: 26606
+SHA256sum: 6971cdf6bff69b284b68889cb2d540023858ef37c807085e1374208e491eabc9
 Description:  This is a driver for that allows to use the Linux kernel supported
  hardware ciphers by user-space applications.
 
@@ -1156,8 +1156,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 189
 Filename: kmod-dma-buf_6.18.65-1_x86_64.ipk
-Size: 926
-SHA256sum: 301973cd6c339e80a5d31f88e78708e48f57dcc2d784637694f1f061ad588bb5
+Size: 924
+SHA256sum: d646ca8cc14765fec2942995c0ac55afe8171b6dc1dfb9edcd410cc4ed2a4f63
 Description:  DMA shared buffer support
 
 Package: kmod-dnsresolver
@@ -1169,8 +1169,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 5825
 Filename: kmod-dnsresolver_6.18.65-1_x86_64.ipk
-Size: 6562
-SHA256sum: 45b58f2fb05248829b78cc638ef9502064da3238214c81e6c9071cf20b9fbe2a
+Size: 6556
+SHA256sum: 6b5116668c58015d3076a6b31334883fe7dc0f1775f9a28a68dbfd7f448c6d3d
 Description:  In-kernel DNS Resolver
 
 Package: kmod-drm-amdgpu
@@ -1180,10 +1180,10 @@ Provides: kmod-drm-amdgpu-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4960200
+Installed-Size: 4960187
 Filename: kmod-drm-amdgpu_6.18.65-1_x86_64.ipk
-Size: 4799370
-SHA256sum: 4693e62f7096c2f74ecfc3696f0b9bbe0961f4ee692a4f396c753faa3b814a0b
+Size: 4799149
+SHA256sum: ce9bfb66b6f47fa8397fe42d7c5f12a7107419825b7c110b8cd1c769a60f0237
 Description:  Direct Rendering Manager (DRM) support for AMDGPU Cards
 
 Package: kmod-drm-buddy
@@ -1193,10 +1193,10 @@ Provides: kmod-drm-buddy-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1825
+Installed-Size: 1823
 Filename: kmod-drm-buddy_6.18.65-1_x86_64.ipk
-Size: 2566
-SHA256sum: c545cc4b0a9813fb7fa6f7185c8e34a4a88cfbaa456c9126928a30316ef93442
+Size: 2560
+SHA256sum: 37a57a4f5fd3de9a15a978aa0f30dfc6cdb8c80f9d927a204639a1d06b82552d
 Description:  A page based buddy allocator
 
 Package: kmod-drm-display-helper
@@ -1206,10 +1206,10 @@ Provides: kmod-drm-display-helper-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 85440
+Installed-Size: 85434
 Filename: kmod-drm-display-helper_6.18.65-1_x86_64.ipk
-Size: 85020
-SHA256sum: a4ff26d64842a0a4446838c7dea0e11057281a29e6381693758ebd48fbaedf54
+Size: 85012
+SHA256sum: 00a83654c5190bea3a7de2bac8387df9dc047cfd1f7d70f694dcac12e44b4b13
 Description:  DRM helpers for display adapters drivers.
 
 Package: kmod-drm-exec
@@ -1219,10 +1219,10 @@ Provides: kmod-drm-exec-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3346
+Installed-Size: 3343
 Filename: kmod-drm-exec_6.18.65-1_x86_64.ipk
-Size: 4099
-SHA256sum: 7bf52d45259b59719df253188c76518848e4710af48eb71b81c8ac3d771d7096
+Size: 4107
+SHA256sum: 6370b1d5069878fb132ba0ef89a9e495c2e1ba87da60a171d433a4e5a270cd1b
 Description:  Execution context for command submissions.
 
 Package: kmod-drm-i915
@@ -1232,10 +1232,10 @@ Provides: kmod-drm-i915-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1780892
+Installed-Size: 1780886
 Filename: kmod-drm-i915_6.18.65-1_x86_64.ipk
-Size: 1735997
-SHA256sum: a5289c50378b5f8e4b921d8d8fb9600167dc0d41fb83f9e7689a47427b40ec8b
+Size: 1736008
+SHA256sum: 5f3f291931ddadd13e1617d68c4295f35217457705ca2d5b7bb0c0af9d68a8f5
 Description:  Direct Rendering Manager (DRM) support for Intel GPU
 
 Package: kmod-drm-kms-helper
@@ -1247,8 +1247,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 190
 Filename: kmod-drm-kms-helper_6.18.65-1_x86_64.ipk
-Size: 972
-SHA256sum: 94e35704c9a499d672062be47f2fd5dcb84e8aab490ce5292d8f9776e7d29bdc
+Size: 976
+SHA256sum: 2c752700e7b3c6af5d26d2e456a80c4b3db72c5dff5de00d597754ebfdfbecbf
 Description:  CRTC helpers for KMS drivers.
 
 Package: kmod-drm-sched
@@ -1258,10 +1258,10 @@ Provides: kmod-drm-sched-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 23780
+Installed-Size: 23777
 Filename: kmod-drm-sched_6.18.65-1_x86_64.ipk
-Size: 24467
-SHA256sum: ff25df9b05bf11b891eecca493f1c65c7b3e3e9f3b431198ffcb97f47f72b124
+Size: 24460
+SHA256sum: 86d33b858a5611d44599a4c3d3f27a70249e1398a42bd1aaedbc650e76ddb7e3
 Description:  The GPU scheduler provides entities which allow userspace to push jobs
  into software queues which are then scheduled on a hardware run queue.
 
@@ -1272,10 +1272,10 @@ Provides: kmod-drm-suballoc-helper-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5406
+Installed-Size: 5403
 Filename: kmod-drm-suballoc-helper_6.18.65-1_x86_64.ipk
-Size: 6130
-SHA256sum: 8c209b94f3f06fc695a0a8b7607e795acca80f3900920cf9b47b7d095b2c11fd
+Size: 6123
+SHA256sum: 5a1bc3ac76bff46d12844b087bb88c234c0535997524921a6db4d1b3b8b83883
 Description:  DRM suballocation helper.
 
 Package: kmod-drm-ttm-helper
@@ -1285,10 +1285,10 @@ Provides: kmod-drm-ttm-helper-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6227
+Installed-Size: 6225
 Filename: kmod-drm-ttm-helper_6.18.65-1_x86_64.ipk
-Size: 7032
-SHA256sum: 5f8b5be362163e821d032116a78664c7e7b067e1c43f0791c72170613495a2d9
+Size: 7029
+SHA256sum: bf0bd04695b3e3d3c366a64086d34bad92c59d9493e6b2d9a44f1d0d35d41734
 Description:  Helpers for ttm-based gem objects
 
 Package: kmod-drm-ttm
@@ -1298,10 +1298,10 @@ Provides: kmod-drm-ttm-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 46961
+Installed-Size: 46959
 Filename: kmod-drm-ttm_6.18.65-1_x86_64.ipk
-Size: 47182
-SHA256sum: e0760eecd1514550f1d523a2b94dfa3f7c66b94218103d0e7d894b9c5565468f
+Size: 47190
+SHA256sum: fe4bcf8d97b8ac04ca42ac928fb3cc2546b5723c5a2ed68c2e327cc35fc3df25
 Description:  GPU memory management subsystem for devices with multiple GPU memory types.
  Will be enabled automatically if a device driver uses it.
 
@@ -1312,10 +1312,10 @@ Provides: kmod-drm-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 176
+Installed-Size: 174
 Filename: kmod-drm_6.18.65-1_x86_64.ipk
-Size: 944
-SHA256sum: 6565b4b4075b9c5e3f1f4b10f8980e992a5a53104d61e8722851cdc816152672
+Size: 949
+SHA256sum: c15f0b06eaf8b5f95b317e590e9acb5bbafc2e19557bd8fcd796300b606f9a9f
 Description:  Direct Rendering Manager (DRM) core support
 
 Package: kmod-dummy
@@ -1325,10 +1325,10 @@ Provides: kmod-dummy-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2650
+Installed-Size: 2647
 Filename: kmod-dummy_6.18.65-1_x86_64.ipk
-Size: 3396
-SHA256sum: a8ab6ae4e2b1d983ac6b14918e6963ac07073ee96409a4439697f2d765641255
+Size: 3391
+SHA256sum: a88e5571eabef044bd94afbf9cdb3c6da8dca844310264e36ea777329d546635
 Description:  The dummy network device
 
 Package: kmod-e1000
@@ -1338,10 +1338,10 @@ Provides: kmod-e1000-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 66543
+Installed-Size: 66540
 Filename: kmod-e1000_6.18.65-1_x86_64.ipk
-Size: 66753
-SHA256sum: d3779fbe316c69594af1f6d8203b0bcfd31eb1b6e39b7e377c076c2530e5b387
+Size: 66743
+SHA256sum: 44c4b1e47a41757cb9cc25505d55ee9a7431116b8c6f67dedeaa9d17fda11fd8
 Description:  Kernel modules for Intel(R) PRO/1000 PCI Ethernet adapters.
 
 Package: kmod-e1000e
@@ -1351,10 +1351,10 @@ Provides: kmod-e1000e-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 121230
+Installed-Size: 121226
 Filename: kmod-e1000e_6.18.65-1_x86_64.ipk
-Size: 119299
-SHA256sum: e201dff8448e8c82b7cec3e56123fe36f8a5f8fed3335848c4a7550c1c912aea
+Size: 119201
+SHA256sum: 5029e5b27f36eb2ddc3bdf892962967191caf7c58ec9759d9908739633a19e6d
 Description:  Kernel modules for Intel(R) PRO/1000 PCIe Ethernet adapters.
 
 Package: kmod-ebtables-ipv4
@@ -1364,10 +1364,10 @@ Provides: kmod-ebtables-ipv4-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6041
+Installed-Size: 6036
 Filename: kmod-ebtables-ipv4_6.18.65-1_x86_64.ipk
-Size: 6779
-SHA256sum: c11974c4a4b2f6f2dbe60422d8d93fc40a067f632f62ea2478b64cac4dc7a9b1
+Size: 6791
+SHA256sum: 1eec4ae617e0c6373e1e2a246e6dcc8acf1f6472675a996019b24ba33b897ddc
 Description:  This option adds the IPv4 support to ebtables, which allows basic
  IPv4 header field filtering, ARP filtering as well as SNAT, DNAT targets.
 
@@ -1378,10 +1378,10 @@ Provides: kmod-ebtables-ipv6-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2514
+Installed-Size: 2513
 Filename: kmod-ebtables-ipv6_6.18.65-1_x86_64.ipk
-Size: 3315
-SHA256sum: 0c5eb2f5bbc090e6a3b2f22d6f5a7f4a503ee6e9e8a66d5bb73aa500037dc3ff
+Size: 3310
+SHA256sum: 5b8a899d116a346b9545b8da313c7bdd0eaa84b7c074cbc88fd02f49936b44e6
 Description:  This option adds the IPv6 support to ebtables, which allows basic
  IPv6 header field filtering and target support.
 
@@ -1392,10 +1392,10 @@ Provides: kmod-ebtables-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 27792
+Installed-Size: 27791
 Filename: kmod-ebtables_6.18.65-1_x86_64.ipk
-Size: 28572
-SHA256sum: 1344e0f6fbcdfc2bb638b93fb5db8a95bf07e667650a11be3a10aa5d2b6669a9
+Size: 28574
+SHA256sum: 8843c53d89ef4efff5cbd9d59256edb99f8ac82bfe98bad41bbadd4fc82424ea
 Description:  ebtables is a general, extensible frame/packet identification
  framework. It provides you to do Ethernet
  filtering/NAT/brouting on the Ethernet bridge.
@@ -1407,10 +1407,10 @@ Provides: kmod-fb-cfb-copyarea-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 190
+Installed-Size: 189
 Filename: kmod-fb-cfb-copyarea_6.18.65-1_x86_64.ipk
-Size: 944
-SHA256sum: b7dc32f95c0683ad880a66f84e70ee0f74a378f87dc1b00225965e7fb35a9d46
+Size: 938
+SHA256sum: 184112ae4611fefbcc4c1617f5329835d310de01f71c9a945777e47e95aa680e
 Description:  Kernel support for software copy area
 
 Package: kmod-fb-cfb-fillrect
@@ -1422,8 +1422,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 190
 Filename: kmod-fb-cfb-fillrect_6.18.65-1_x86_64.ipk
-Size: 942
-SHA256sum: 068231ada2acb92faa3fd866d26eac82447f08da597cd78730c6d686c006b9e2
+Size: 945
+SHA256sum: f035658c076c32798d20de93087488d67fd29f3a8579c4a56832cc1505369767
 Description:  Kernel support for software rectangle filling
 
 Package: kmod-fb-cfb-imgblt
@@ -1433,10 +1433,10 @@ Provides: kmod-fb-cfb-imgblt-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 188
+Installed-Size: 189
 Filename: kmod-fb-cfb-imgblt_6.18.65-1_x86_64.ipk
-Size: 942
-SHA256sum: b341663bff526b60246f8f3455a5825049fd13673f275ff296b18436aabe6196
+Size: 941
+SHA256sum: c0c3a1fe847d447c01c15d936e9ab63e0ab6c56b754d8470fca1310d3726dc4b
 Description:  Kernel support for software image blitting
 
 Package: kmod-fb-sys-fops
@@ -1448,8 +1448,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 190
 Filename: kmod-fb-sys-fops_6.18.65-1_x86_64.ipk
-Size: 939
-SHA256sum: da48a4c19429afe484bd9764a24fb5e3e3f106d0522995da0ea67d4e9136f8d9
+Size: 938
+SHA256sum: c2c6e037b38cd1658265e6465482749413d19b2a9369aafa8b9c0ff772863ace
 Description:  Kernel support for framebuffer sys ops
 
 Package: kmod-fb-sys-ram
@@ -1459,10 +1459,10 @@ Provides: kmod-fb-sys-ram-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 208
+Installed-Size: 207
 Filename: kmod-fb-sys-ram_6.18.65-1_x86_64.ipk
-Size: 968
-SHA256sum: 5e5e641b259490853885fe399a004f7eefdbee370732f3748933600f1b21d99f
+Size: 967
+SHA256sum: b643dc088446a30b4fb79b6f47798756ea76f8c848db3b4fa1dd0de71510b1dc
 Description:  Kernel support for framebuffers in system RAM
 
 Package: kmod-fb
@@ -1475,7 +1475,7 @@ Architecture: x86_64
 Installed-Size: 191
 Filename: kmod-fb_6.18.65-1_x86_64.ipk
 Size: 938
-SHA256sum: 1f8e0609566bde6f1d2c6b8e00684d051d0c9265680a24de00b2e65fe1ea430c
+SHA256sum: 8a8bc7325ce1fb04408b62da99b66ddca2a2b231ba536f113667ff401e1b4fc9
 Description:  Kernel support for framebuffers and framebuffer console.
 
 Package: kmod-forcedeth
@@ -1485,10 +1485,10 @@ Provides: kmod-forcedeth-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 36330
+Installed-Size: 36328
 Filename: kmod-forcedeth_6.18.65-1_x86_64.ipk
-Size: 36994
-SHA256sum: 871e724d6f79416a32bcb55a5e9ee0c482bd18b9454142d357917536f9e2e447
+Size: 36974
+SHA256sum: 7a6824411237be8b92ca5f7ec5207a483e0d4bdd4f24add143043a61a530544b
 Description:  Kernel driver for Nvidia Ethernet support
 
 Package: kmod-fs-btrfs
@@ -1498,10 +1498,10 @@ Provides: kmod-fs-btrfs-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 872810
+Installed-Size: 872813
 Filename: kmod-fs-btrfs_6.18.65-1_x86_64.ipk
-Size: 851259
-SHA256sum: 1649f4637c20c4f9a4176911fe115a1cd1f967b752d9082d0b52a98dff5a6823
+Size: 851238
+SHA256sum: 1764d8d829c3fadda6c8c0a547dabef715288f59d894a4e8079205d03bc05d3b
 Description:  Kernel module for BTRFS support
 
 Package: kmod-fs-cifs
@@ -1511,10 +1511,10 @@ Provides: kmod-fs-cifs-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 468644
+Installed-Size: 468639
 Filename: kmod-fs-cifs_6.18.65-1_x86_64.ipk
-Size: 456530
-SHA256sum: 4d0fbbf718f2fc25962c851d26782d61aee5853f7c371df566a3ac4e84369e9a
+Size: 456479
+SHA256sum: c25f596d78e45ec8603ca19897603797a1f6514f13a5ef9640bc15a313bde054
 Description:  Kernel module for CIFS support
 
 Package: kmod-fs-exfat
@@ -1524,10 +1524,10 @@ Provides: kmod-fs-exfat-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 52935
+Installed-Size: 52933
 Filename: kmod-fs-exfat_6.18.65-1_x86_64.ipk
-Size: 53205
-SHA256sum: 502fa37a91d40779af51398fc29462320df07834cfdcda061497b6fd92e05f49
+Size: 53199
+SHA256sum: a25a8a9cfc9ec8f1e1f847a2520808e640a8945f80b49ccf2150e844f709129f
 Description:  Kernel module for exFAT filesystem support
 
 Package: kmod-fs-ext4
@@ -1540,7 +1540,7 @@ Architecture: x86_64
 Installed-Size: 234
 Filename: kmod-fs-ext4_6.18.65-1_x86_64.ipk
 Size: 1000
-SHA256sum: 1cea0b3cc1ea3b1e35768e13823f896b62f52f6950ea0729c3877dd1524b17b5
+SHA256sum: 54ab203ac8fa56ef273f31596a9e2001eafe6167f2c4ddde3dde351399c7546b
 Description:  Kernel module for EXT4 filesystem support
 
 Package: kmod-fs-f2fs
@@ -1552,8 +1552,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 221
 Filename: kmod-fs-f2fs_6.18.65-1_x86_64.ipk
-Size: 990
-SHA256sum: 6ad67ab48e45b0b939fa36655b67e0a41614197cebaa50079ff923910ef72602
+Size: 988
+SHA256sum: 4247296e57e4976b7d198eb0d196a5011bb11d131546fca5a1d2e853c06fc0ad
 Description:  Kernel module for F2FS filesystem support
 
 Package: kmod-fs-netfs
@@ -1563,10 +1563,10 @@ Provides: kmod-fs-netfs-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 77402
+Installed-Size: 77399
 Filename: kmod-fs-netfs_6.18.65-1_x86_64.ipk
-Size: 76407
-SHA256sum: 1ecb427dc3cf9413bf44036b90adfb4f8612b98da863b4c6975ff075adf4d9ed
+Size: 76441
+SHA256sum: 33cccb21229595a61602747baca8959e2a692c9b7697e90cc35d939757f3dea3
 Description:  Network Filesystems support
 
 Package: kmod-fs-ntfs3
@@ -1576,10 +1576,10 @@ Provides: kmod-fs-ntfs3-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 154112
+Installed-Size: 154107
 Filename: kmod-fs-ntfs3_6.18.65-1_x86_64.ipk
-Size: 152762
-SHA256sum: 25be62a264f592ccaf7cca6165bc04344cf1ddb024c1bb4439cbc2d3a4d449e7
+Size: 152756
+SHA256sum: ca898d50e5b37ed7f74f5015dfee3e7ad193b577e63c159ef8ae9d671487ce7c
 Description:  Kernel module for fully functional NTFS filesystem support. It allows
  reading as well as writing.
  
@@ -1592,10 +1592,10 @@ Provides: kmod-fs-smbfs-common-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3227
+Installed-Size: 3225
 Filename: kmod-fs-smbfs-common_6.18.65-1_x86_64.ipk
-Size: 3999
-SHA256sum: ae9f8c06b53f46b6a12326e3386e229ee3b737b23240c568b27c74100d666579
+Size: 3998
+SHA256sum: 770ea505e93fcb0f85b59ff76013b6293f5bc4553e5432cbc1b9a164cd56b535
 Description:  Kernel module dependency for CIFS or SMB_SERVER support
 
 Package: kmod-fs-vfat
@@ -1605,10 +1605,10 @@ Provides: kmod-fs-vfat-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 56932
+Installed-Size: 56930
 Filename: kmod-fs-vfat_6.18.65-1_x86_64.ipk
-Size: 57321
-SHA256sum: 8b1265c7298c843be53df7713af9947ba454561f77d5d5b486bac251dd0e5cf2
+Size: 57296
+SHA256sum: 57c4cbb30ab3248a87fbe9e73be21047e54d9799ff8cbcf7ad8bd4f58ac143b9
 Description:  Kernel module for VFAT filesystem support
 
 Package: kmod-fuse
@@ -1618,10 +1618,10 @@ Provides: kmod-fuse-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 95661
+Installed-Size: 95657
 Filename: kmod-fuse_6.18.65-1_x86_64.ipk
-Size: 94865
-SHA256sum: eea05e4f8dc69969939a48cfb31303fb4f9ddcf9134ad7ecd303c7cea4b2577e
+Size: 94874
+SHA256sum: 5041eac61564b293f637b86fc6d51111723627be3cae066c02fbca704274b288
 Description:  Kernel module for userspace filesystem support
 
 Package: kmod-gre
@@ -1631,10 +1631,10 @@ Provides: kmod-gre-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 17758
+Installed-Size: 17754
 Filename: kmod-gre_6.18.65-1_x86_64.ipk
-Size: 18513
-SHA256sum: a23f536b929d2f64c65a259d26c309e4d8d1ac4e42d867b4ae49dfedb1219dc7
+Size: 18511
+SHA256sum: 09b52af583b8fcb3201d0eaa2462d6bde2f96b6a81ff3ba0daffccb26710fe51
 Description:  Generic Routing Encapsulation support
 
 Package: kmod-hid-generic
@@ -1646,8 +1646,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 183
 Filename: kmod-hid-generic_6.18.65-1_x86_64.ipk
-Size: 926
-SHA256sum: 5793b62eefe90ded0a042f87e9ad65cf0df1ae3a8fa424f4ab3b868d551beca2
+Size: 929
+SHA256sum: d132ecd8d70fbf69dbf3f0904cfb6c6866b8fe49fa4137e3b53c41d9a9cb35c1
 Description:  Generic HID device support
 
 Package: kmod-hid
@@ -1657,10 +1657,10 @@ Provides: kmod-hid-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 177
+Installed-Size: 176
 Filename: kmod-hid_6.18.65-1_x86_64.ipk
-Size: 925
-SHA256sum: 7e43db0b82826c45a99804cd0bd9c259d1e4b92c3b409e5ee3b8bde0cbb815e6
+Size: 928
+SHA256sum: 6ca6063dae1a0ca716f6d57816063bad18c92037f3dec4ee351a72b08985a0c1
 Description:  Kernel modules for HID devices
 
 Package: kmod-hwmon-core
@@ -1672,8 +1672,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-hwmon-core_6.18.65-1_x86_64.ipk
-Size: 840
-SHA256sum: 3ea0653b35503cf1ca481a07a23d737229f95a69a844fd889e886f00eb4aac37
+Size: 841
+SHA256sum: cb25ca19fea9b88f476350065895f767266992b2e991e8cbb43912986c6df60d
 Description:  Kernel modules for hardware monitoring
 
 Package: kmod-i2c-algo-bit
@@ -1685,8 +1685,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 185
 Filename: kmod-i2c-algo-bit_6.18.65-1_x86_64.ipk
-Size: 938
-SHA256sum: c44e213d6bf70f5ed731a7fa8d4852ec2dafbcc029a80a6e34da92b4560a37fc
+Size: 939
+SHA256sum: 46c305c0d54f2af96b1ce91ad48ddc49659d8dc8535ccc8786c64a20269d2f63
 Description:  Kernel modules for I2C bit-banging interfaces
 
 Package: kmod-i2c-core
@@ -1696,10 +1696,10 @@ Provides: kmod-i2c-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6335
+Installed-Size: 6329
 Filename: kmod-i2c-core_6.18.65-1_x86_64.ipk
-Size: 7116
-SHA256sum: eb6c161c488e113c6a88ad455f0b96e6d6d9015b45ff21aa712427bd128a5d9f
+Size: 7113
+SHA256sum: 48325b472e61421eb8fb66479c0e3af4ed150370622e600605fb9e5e388948d8
 Description:  Kernel modules for I2C support
 
 Package: kmod-i40e
@@ -1709,10 +1709,10 @@ Provides: kmod-i40e-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 252759
+Installed-Size: 252756
 Filename: kmod-i40e_6.18.65-1_x86_64.ipk
-Size: 249192
-SHA256sum: a629ea49ee28e2e2536da0923be90e5824b4c22cfe09ded0b8223ef362b684df
+Size: 249206
+SHA256sum: ee8895a6b55b95cd8bf5946f60774555d9e5f6b493041dfd5732c071a86a7082
 Description:  Kernel modules for Intel(R) Ethernet Controller XL710 Family 40 Gigabit Ethernet adapters.
 
 Package: kmod-iavf
@@ -1722,10 +1722,10 @@ Provides: kmod-iavf-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 94990
+Installed-Size: 94986
 Filename: kmod-iavf_6.18.65-1_x86_64.ipk
-Size: 94683
-SHA256sum: 3c9b948237b9e82d8e6ae39f57d54fa9a1fab862e547e8ea95fbac6f4803afcc
+Size: 94677
+SHA256sum: e7089d1e38ba989d6f8db56794ec9baab36bc52217bc554cca84834029166b5d
 Description:  Kernel modules for Intel XL710,
  X710, X722, XXV710, and all devices advertising support for
  Intel Ethernet Adaptive Virtual Function devices.
@@ -1737,10 +1737,10 @@ Provides: kmod-ifb-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4826
+Installed-Size: 4823
 Filename: kmod-ifb_6.18.65-1_x86_64.ipk
-Size: 5547
-SHA256sum: 245dc8198c356989d94af9b05d6360c62c048a512a66392effd13eb8804e1f9a
+Size: 5543
+SHA256sum: 65c3d353d0b1cdcc7eab65cc37ce6f7dfedeb5a3a24745579568c5cf37d250a6
 Description:  The Intermediate Functional Block
 
 Package: kmod-igb
@@ -1750,10 +1750,10 @@ Provides: kmod-igb-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 126941
+Installed-Size: 126937
 Filename: kmod-igb_6.18.65-1_x86_64.ipk
-Size: 125296
-SHA256sum: a11cb8057c94b5ced4c18453680b695134d97dd05ebb6303f1b966e138e54869
+Size: 125254
+SHA256sum: 1c9b251097e803257041aa6da3d58988c7b2523ceed08e2d0dd0a60f875b4d04
 Description:  Kernel modules for Intel(R) 82575/82576 PCI-Express Gigabit Ethernet adapters.
 
 Package: kmod-igbvf
@@ -1763,10 +1763,10 @@ Provides: kmod-igbvf-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 25085
+Installed-Size: 25083
 Filename: kmod-igbvf_6.18.65-1_x86_64.ipk
-Size: 25753
-SHA256sum: 33a5685e50df9f515e8705efef3933d64fac25dc23d024e2b279b7a85a98432d
+Size: 25756
+SHA256sum: d2ac58b14902d5839347345e78056f5ef12ee551085ea7a8abef57f248b4778c
 Description:  Kernel modules for Intel(R) 82576 Virtual Function Ethernet adapters.
 
 Package: kmod-igc
@@ -1776,10 +1776,10 @@ Provides: kmod-igc-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 86978
+Installed-Size: 86974
 Filename: kmod-igc_6.18.65-1_x86_64.ipk
-Size: 86616
-SHA256sum: a7a788a3464cc5692c3d3649f9834dd5188635b7e4eb1667dab531858d73b405
+Size: 86629
+SHA256sum: bc2446ff259474ae17a880dbdefebf26c129954acbd839dd942c0177eb3d7431
 Description:  Kernel modules for Intel(R) Ethernet Controller I225 Series
 
 Package: kmod-inet-diag
@@ -1789,10 +1789,10 @@ Provides: kmod-inet-diag-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 18189
+Installed-Size: 18187
 Filename: kmod-inet-diag_6.18.65-1_x86_64.ipk
 Size: 18989
-SHA256sum: 9dacc4a8e27d5d48c70b6378cf2f37e80deffb83a0ef666556fe801bfe72d90d
+SHA256sum: 82d6ac2e722c411441ce8ab0d7467036c1afca5da736378b67b0a111c2e7eb8d
 Description:  Support for INET (TCP, DCCP, etc) socket monitoring interface used by
  native Linux tools such as ss.
 
@@ -1805,8 +1805,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-input-core_6.18.65-1_x86_64.ipk
-Size: 837
-SHA256sum: f0f3c8c3d502806925cf4c85e832432ccbd3b9b825db5173a4815dcb33873dcf
+Size: 838
+SHA256sum: af72913e75229bb2229bc5e67f570e6ab31f61b04ea57e392258f905176748f2
 Description:  Kernel modules for support of input device
 
 Package: kmod-input-evdev
@@ -1816,10 +1816,10 @@ Provides: kmod-input-evdev-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 10098
+Installed-Size: 10093
 Filename: kmod-input-evdev_6.18.65-1_x86_64.ipk
-Size: 10872
-SHA256sum: e86eef7d7a80b488db9598fad9383874e15d86e5c858703b23a30bfdbf65cd0c
+Size: 10883
+SHA256sum: af8e2b1aa0b6a38d161f89668b1388e1104069f11bde428f7ac34fc89f2ff8e1
 Description:  Kernel modules for support of input device events
 
 Package: kmod-ip6tables-extra
@@ -1829,10 +1829,10 @@ Provides: kmod-ip6tables-extra-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7203
+Installed-Size: 7205
 Filename: kmod-ip6tables-extra_6.18.65-1_x86_64.ipk
-Size: 7972
-SHA256sum: 89a84c9381b197fba5816bf14ef120f6c792623da28e54520e51233a97842baf
+Size: 7962
+SHA256sum: 5a567325a4f4dd67753eed52fd1c7d92494164e8b80bc3713ee8d9c3f950b12f
 Description:  Netfilter IPv6 extra header matching modules
 
 Package: kmod-ip6tables
@@ -1842,10 +1842,10 @@ Provides: kmod-ip6tables-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4804
+Installed-Size: 4802
 Filename: kmod-ip6tables_6.18.65-1_x86_64.ipk
-Size: 5540
-SHA256sum: 9ae00cd2740e0ce7bf3fe421e8a5f56283e24d3023cbc2c41a15796c0ec27932
+Size: 5534
+SHA256sum: 911e7b75b728b530670f6afa8be2640d25306e9f96a87a810d9826d3550ae265
 Description:  Netfilter IPv6 firewalling support
 
 Package: kmod-ipsec
@@ -1855,10 +1855,10 @@ Provides: kmod-ipsec-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 54870
+Installed-Size: 54869
 Filename: kmod-ipsec_6.18.65-1_x86_64.ipk
-Size: 55655
-SHA256sum: 1d6083ff96d9541865a3368ed348a0c6dc0f65f9c4c569a33a466b3370590629
+Size: 55645
+SHA256sum: 199af52be32935fcbe671251437bfe9fb2f89b94625deaca17ea8edcca377d3a
 Description:  Kernel modules for IPsec support in both IPv4 and IPv6.
  Includes:
  - af_key
@@ -1873,10 +1873,10 @@ Provides: kmod-ipt-conntrack-extra-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 22130
+Installed-Size: 22127
 Filename: kmod-ipt-conntrack-extra_6.18.65-1_x86_64.ipk
 Size: 22916
-SHA256sum: 4e5d1fd22d24537451d4c2014d875a65e6d03bb1dba418bcd88fb78fca54ab5f
+SHA256sum: d17eb9c099e02e10c4821847f2e07e429677ec68ff32dc41ebe2070acefa6ac0
 Description:  Netfilter (IPv4) extra kernel modules for connection tracking
  Includes:
  - connbytes
@@ -1892,10 +1892,10 @@ Provides: kmod-ipt-conntrack-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7270
+Installed-Size: 7266
 Filename: kmod-ipt-conntrack_6.18.65-1_x86_64.ipk
-Size: 8109
-SHA256sum: 9a39f7a7d449a3120fe807a4cca98bc42b42d9deaf95f7a2d9d73c565a9c63b0
+Size: 8105
+SHA256sum: 6f08bf31cf1979bbb9fc12610873ad24d3d8a0f1b7ae0564b3eef67c124c9e9a
 Description:  Netfilter (IPv4) kernel modules for connection tracking
  Includes:
  - conntrack
@@ -1911,10 +1911,10 @@ Provides: kmod-ipt-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 14884
+Installed-Size: 14881
 Filename: kmod-ipt-core_6.18.65-1_x86_64.ipk
-Size: 15628
-SHA256sum: 987064740f9efbe2afa5943f36a9e53adc5afe425c0fc107e1593dc286caf335
+Size: 15622
+SHA256sum: 9b6504114f3a489bde1612d0b117f4bcec5552aa18e16d6e020ce7826ca8154c
 Description:  Netfilter core kernel modules
  Includes:
  - comment
@@ -1932,10 +1932,10 @@ Provides: kmod-ipt-extra-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7920
+Installed-Size: 7918
 Filename: kmod-ipt-extra_6.18.65-1_x86_64.ipk
-Size: 8721
-SHA256sum: 12f99173448aa43de42a6b611e5260a39176b5efa9ad805fe436e2f1f47e5f05
+Size: 8713
+SHA256sum: aa58698cf07f2740079ef8abc80f4b3e99fc7158133fb8fa8de75d46ab2601af
 Description:  Other Netfilter (IPv4) kernel modules
  Includes:
  - addrtype
@@ -1950,10 +1950,10 @@ Provides: kmod-ipt-ipopt-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 10570
+Installed-Size: 10569
 Filename: kmod-ipt-ipopt_6.18.65-1_x86_64.ipk
-Size: 11392
-SHA256sum: f26db9892c7490784b3bbbf6d1aa69e758194fcac4c25bb790b1edf5f4b6b981
+Size: 11386
+SHA256sum: 24a5c6ff30665632c72489050305907959f7531f476baef08f8fb19b3549d770
 Description:  Netfilter (IPv4) modules for matching/changing IP packet options
  Includes:
  - CLASSIFY
@@ -1975,10 +1975,10 @@ Provides: kmod-ipt-ipset-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 300206
+Installed-Size: 300205
 Filename: kmod-ipt-ipset_6.18.65-1_x86_64.ipk
-Size: 300336
-SHA256sum: d3854c52ea7e4be0cb817f8927d796334497fb55c74e8211fa055151400b958c
+Size: 300351
+SHA256sum: f177b27d8a524dab3b8f3b2c753bd8f35beb5e15b04740be383a8f0328f52323
 Description:  IPset netfilter modules
 
 Package: kmod-ipt-nat6
@@ -1988,10 +1988,10 @@ Provides: kmod-ipt-nat6-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4719
+Installed-Size: 4717
 Filename: kmod-ipt-nat6_6.18.65-1_x86_64.ipk
-Size: 5493
-SHA256sum: 408ee34271b4dca8240ea15529a563f68fe92fb7865c06d1c87045da74de3ee3
+Size: 5488
+SHA256sum: 516c1f371b8b2b5b8fdd18c2b4c9dae51954b86340987ec8d3df1209d3f64827
 Description:  Netfilter (IPv6) kernel modules for NAT targets
 
 Package: kmod-ipt-nat
@@ -2003,11 +2003,24 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 6433
 Filename: kmod-ipt-nat_6.18.65-1_x86_64.ipk
-Size: 7232
-SHA256sum: ed81c1d78d885caef980800bf795290751da34dfc54ff0f81e81d669de5398fd
+Size: 7224
+SHA256sum: 3bad6c3889c6ec2582b1d5681dfbe8ae712a5632e053d66afde9f4a489526930
 Description:  Netfilter (IPv4) kernel modules for basic NAT targets
  Includes:
  - MASQUERADE
+
+Package: kmod-ipt-offload
+Version: 6.18.65-1
+Depends: kernel (=6.18.65-1-f3912b99aae5f73fb79d2e83c6604518), kmod-ipt-core, kmod-nf-flow
+Provides: kmod-ipt-offload-any
+License: GPL-2.0
+Section: kernel
+Architecture: x86_64
+Installed-Size: 7724
+Filename: kmod-ipt-offload_6.18.65-1_x86_64.ipk
+Size: 8523
+SHA256sum: cb504777b6c8fb1fb7260451d79daff16ea9f14cadcbdb30db283c168df35d65
+Description:  Netfilter routing/NAT offload support
 
 Package: kmod-ipt-physdev
 Version: 6.18.65-1
@@ -2016,10 +2029,10 @@ Provides: kmod-ipt-physdev-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2221
+Installed-Size: 2218
 Filename: kmod-ipt-physdev_6.18.65-1_x86_64.ipk
-Size: 2976
-SHA256sum: f8257d7e49f893b01f89ef5abf60d5aa749656c2c7ac5350135b939c24738573
+Size: 2968
+SHA256sum: bede6acac837cbf76ec634375ec27e295795b3db7f30563c276a5f185dfcfa82
 Description:  The iptables physdev kernel module
 
 Package: kmod-ipt-raw
@@ -2029,10 +2042,10 @@ Provides: kmod-ipt-raw-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2078
+Installed-Size: 2073
 Filename: kmod-ipt-raw_6.18.65-1_x86_64.ipk
-Size: 2821
-SHA256sum: 605625ba27bce3438c9d4828b4f93219b022e4cb3131fc6ae1a8e2780c0c842f
+Size: 2819
+SHA256sum: 22e600a86b41494749d118f5926deb66af195998dca33ea2e13769093bcd3bd0
 Description:  Netfilter IPv4 raw table support
 
 Package: kmod-ipt-tproxy
@@ -2042,10 +2055,10 @@ Provides: kmod-ipt-tproxy-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3433
+Installed-Size: 3430
 Filename: kmod-ipt-tproxy_6.18.65-1_x86_64.ipk
-Size: 4204
-SHA256sum: 764bff1d229e3edb2342d6c5179ca7bd2ddaf89119545b723842be1066710a3a
+Size: 4203
+SHA256sum: 5861286bd3f61dba72fbdd69e0c9e741df56f4bfa413929f30ac8396a61555fe
 Description:  Kernel modules for Transparent Proxying
 
 Package: kmod-iptables
@@ -2057,8 +2070,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 185
 Filename: kmod-iptables_6.18.65-1_x86_64.ipk
-Size: 907
-SHA256sum: 11281f404c2160a84ed37a3ae9f78e251d24f74af4b60e31fe0217ae9874a540
+Size: 906
+SHA256sum: 1fbd826e8b2639c17bb3eb5866a2f20fd4bbf322de9d1f46eaf5dc544f6895ac
 Description:  Iptables legacy
 
 Package: kmod-iptunnel4
@@ -2068,10 +2081,10 @@ Provides: kmod-iptunnel4-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2913
+Installed-Size: 2909
 Filename: kmod-iptunnel4_6.18.65-1_x86_64.ipk
-Size: 3661
-SHA256sum: adcfa2b479c5c9bd12eb9440bfeb2aef0859f5ea16c9624d33e6d3429c827461
+Size: 3657
+SHA256sum: 5ae8735e7981d76407ac3e31d662345f416a7e8dafaea25933143a4276ebe946
 Description:  Kernel modules for IPv4 tunneling
 
 Package: kmod-iptunnel
@@ -2081,10 +2094,10 @@ Provides: kmod-iptunnel-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 14701
+Installed-Size: 14694
 Filename: kmod-iptunnel_6.18.65-1_x86_64.ipk
-Size: 15453
-SHA256sum: d1f68c2c5603f79aac6085a4a4a102c178268411fb5b19426bb17a23110f8b90
+Size: 15440
+SHA256sum: d9265452e1ff076baebc3e93f5d3d9f7cec4b529ffd2a5b681cfb3da29404a40
 Description:  Kernel module for generic IP tunnel support
 
 Package: kmod-ixgbe
@@ -2094,10 +2107,10 @@ Provides: kmod-ixgbe-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 203613
+Installed-Size: 203610
 Filename: kmod-ixgbe_6.18.65-1_x86_64.ipk
-Size: 200189
-SHA256sum: af5a50119ff8480daa05e6bb4d9a13a1e82610415878584dc123b4a1298bc26d
+Size: 200165
+SHA256sum: 07344866724a51a1844e1aafa6c43b1a0b05da70accf6f1b029cabb167e5bb6f
 Description:  Kernel modules for Intel(R) 82598/82599 PCI-Express 10 Gigabit Ethernet adapters.
 
 Package: kmod-ixgbevf
@@ -2107,10 +2120,10 @@ Provides: kmod-ixgbevf-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 41048
+Installed-Size: 41047
 Filename: kmod-ixgbevf_6.18.65-1_x86_64.ipk
-Size: 41498
-SHA256sum: cf2bee489137db84d5d0ab776c39f2054adf8a394f2a080c9ea1e64631448e3d
+Size: 41504
+SHA256sum: e826dc3d889d565e52367a373b043518ddeae466a2b1145dee070e96d5cad8d8
 Description:  Kernel modules for Intel(R) 82599 Virtual Function Ethernet adapters.
 
 Package: kmod-l2tp
@@ -2120,10 +2133,10 @@ Provides: kmod-l2tp-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 31990
+Installed-Size: 31985
 Filename: kmod-l2tp_6.18.65-1_x86_64.ipk
-Size: 32587
-SHA256sum: 03cbf3d26b7c25732208c0f445d3673f6f6d7f0202148a950235c316602daae1
+Size: 32603
+SHA256sum: 22a57dfa541a65e926f15bd972b1357c6f7d0de0072afc3a3c01f01064216d64
 Description:  Kernel modules for L2TP V3 Support
 
 Package: kmod-lib-crc-ccitt
@@ -2133,10 +2146,10 @@ Provides: kmod-lib-crc-ccitt-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1672
+Installed-Size: 1670
 Filename: kmod-lib-crc-ccitt_6.18.65-1_x86_64.ipk
-Size: 2443
-SHA256sum: e9d4ca8aae9e25e3a250845d122e5a7d1cf7173f1e55143855c2240ab0388938
+Size: 2445
+SHA256sum: e7f1178761a1f17f4cd535e012208674a8b39f794d093553a01781670c146d08
 Description:  Kernel module for CRC-CCITT support
 
 Package: kmod-lib-crc16
@@ -2146,10 +2159,10 @@ Provides: kmod-lib-crc16-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 224
+Installed-Size: 225
 Filename: kmod-lib-crc16_6.18.65-1_x86_64.ipk
-Size: 963
-SHA256sum: 6132131c7019ea4044a526c87dffe963fc3ec67c7d219897be0a754b121571ee
+Size: 964
+SHA256sum: 7923c27a1054c4e793d25f9767d9194958d5bd99e0fbbe810dab88e156c612a4
 Description:  Kernel module for CRC16 support
 
 Package: kmod-lib-crc32c
@@ -2161,8 +2174,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-lib-crc32c_6.18.65-1_x86_64.ipk
-Size: 837
-SHA256sum: 3ddd6b9c4b1d77562ae664843670cffab8587836ea286ecc08e91483885e14e6
+Size: 836
+SHA256sum: 1a402400b3f43e33495bb3808bb6497dedfcfa0cd63967226a7df383d54e4210
 Description:  Kernel module for CRC32 support
 
 Package: kmod-lib-lzo
@@ -2172,10 +2185,10 @@ Provides: kmod-lib-lzo-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7537
+Installed-Size: 7535
 Filename: kmod-lib-lzo_6.18.65-1_x86_64.ipk
-Size: 8327
-SHA256sum: e989bdd298ebbdcfebff038d1b2ab3a2f2ea25bf1f68eeb4224d967b6ceeab36
+Size: 8330
+SHA256sum: 3653cf92576295200b84997d0b083af6cc878ed0d4ff1d91cb17fc13fc5441a2
 Description:  Kernel module for LZO compression/decompression support
 
 Package: kmod-lib-raid6
@@ -2185,10 +2198,10 @@ Provides: kmod-lib-raid6-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 84496
+Installed-Size: 84495
 Filename: kmod-lib-raid6_6.18.65-1_x86_64.ipk
-Size: 85277
-SHA256sum: edc500e86de6a70751c17379efaf8666301d5b720830915f71d25d6ec942a2c6
+Size: 85281
+SHA256sum: a9226e95b44a32bb3f1d27faa0d43f6493c6d41e6a0b4ba1b49fa6e7717fcb3b
 Description:  Kernel module for RAID6 algorithms
 
 Package: kmod-lib-textsearch
@@ -2198,10 +2211,10 @@ Provides: kmod-lib-textsearch-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5512
+Installed-Size: 5509
 Filename: kmod-lib-textsearch_6.18.65-1_x86_64.ipk
-Size: 6200
-SHA256sum: 4ba48667427e3cce1b20b500e0deeb65a8afc503ee1d926414ccfe41bc246a3a
+Size: 6194
+SHA256sum: 99ec4275a3091c2d3d7c0750307b09016886d9a6f6c774e5597d124de6f98eb5
 Description:  Textsearch support
 
 Package: kmod-lib-xor
@@ -2211,10 +2224,10 @@ Provides: kmod-lib-xor-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5197
+Installed-Size: 5195
 Filename: kmod-lib-xor_6.18.65-1_x86_64.ipk
-Size: 5899
-SHA256sum: ca9f9be5bc0f84da13dbf7573e407a56ea9c17c5b4a2c5f9ec22b0cf09ed3cdb
+Size: 5912
+SHA256sum: 14e31eab9fee42f659ea24212a33e586939d3cfbf74eefb0aaa7329e4ee7a992
 Description:  Kernel module for XOR blocks algorithms
 
 Package: kmod-lib-xxhash
@@ -2224,10 +2237,10 @@ Provides: kmod-lib-xxhash-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3879
+Installed-Size: 3878
 Filename: kmod-lib-xxhash_6.18.65-1_x86_64.ipk
-Size: 4613
-SHA256sum: bf9a94fbe6fb46f068890c1b7801596e391bfdd14e78fb4d6884be6dcd648516
+Size: 4605
+SHA256sum: 62a25b4d809a6b905989044551baf5c838bcde2111494d670fcd42bdf82bcc26
 Description:  xxhash support
 
 Package: kmod-lib-zlib-deflate
@@ -2237,10 +2250,10 @@ Provides: kmod-lib-zlib-deflate-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 190
+Installed-Size: 189
 Filename: kmod-lib-zlib-deflate_6.18.65-1_x86_64.ipk
-Size: 922
-SHA256sum: f5acdc33bfc8bb5907b581484342fb12b1477c94926d43a3c2f4c0ec4dc5d1ee
+Size: 917
+SHA256sum: aa78ebf851f5fba728baf90ca93d3ecd928e98dc6f817959276d8286f046c491
 Description:  Zlib support
 
 Package: kmod-lib-zlib-inflate
@@ -2253,7 +2266,7 @@ Architecture: x86_64
 Installed-Size: 191
 Filename: kmod-lib-zlib-inflate_6.18.65-1_x86_64.ipk
 Size: 921
-SHA256sum: 6a4695b1048041d306b20aebf1e8522699761110c0701d5bce9f370e3f225a99
+SHA256sum: 22bbe0e28f475d068462fe02bfc5cdc91147869695be1ac37dd857789e2575bc
 Description:  Zlib support
 
 Package: kmod-lib-zstd
@@ -2265,8 +2278,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 275741
 Filename: kmod-lib-zstd_6.18.65-1_x86_64.ipk
-Size: 275462
-SHA256sum: 8ade01ce5315368ebdeaeb0fe2441bd8de5aad90e52e998069dcaa40fd432a7e
+Size: 275464
+SHA256sum: db3154c2f4f89629ec73da43ad20affd17025b220fdec0f919e6b00d520ff85e
 Description:  Kernel module for ZSTD compression/decompression support
 
 Package: kmod-libeth
@@ -2278,8 +2291,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 4169
 Filename: kmod-libeth_6.18.65-1_x86_64.ipk
-Size: 4918
-SHA256sum: 7e58a1a623c7ca39862cafd1f1cabd28d58e825dafe726453fc021b8f7f5bcb0
+Size: 4916
+SHA256sum: 86ba40d72677a69eb1b1f60ebfd4168293a34f7b69cc90539826792f5c9341c4
 Description:  Common Intel Ethernet library
 
 Package: kmod-libie-adminq
@@ -2289,10 +2302,10 @@ Provides: kmod-libie-adminq-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1388
+Installed-Size: 1387
 Filename: kmod-libie-adminq_6.18.65-1_x86_64.ipk
-Size: 2166
-SHA256sum: c40df9bfa7dada63ca0de7449e4f546cb1f93a72ef6cc00376a68ba9fcb207ab
+Size: 2167
+SHA256sum: 94e5dfe7d94bccd06319ae137523fd2ffa0bfad87885ba0b8d11ede840a5c460
 Description:  Intel Ethernet common library - adminq helpers
 
 Package: kmod-libie-fwlog
@@ -2302,10 +2315,10 @@ Provides: kmod-libie-fwlog-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 8642
+Installed-Size: 8640
 Filename: kmod-libie-fwlog_6.18.65-1_x86_64.ipk
-Size: 9406
-SHA256sum: a67b5afefafac446b5b46c54d2251dd42f44e112c54e1074560561fd958928fc
+Size: 9401
+SHA256sum: c3fe59324668191bd7efe43f85f8ebe77d02ac53e79a83099141e68a644fd9eb
 Description:  Intel Ethernet library FW Log
 
 Package: kmod-libie
@@ -2315,10 +2328,10 @@ Provides: kmod-libie-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1408
+Installed-Size: 1407
 Filename: kmod-libie_6.18.65-1_x86_64.ipk
-Size: 2137
-SHA256sum: e6eb152ffad9f1e7bf4e6aeb41a2a01a596a01d158f1cf58d44d1033c385963b
+Size: 2140
+SHA256sum: 3fd84748ca731ba35fcb5cf61eed1d2cd49eed01ba15496b8ae3c015eb6aabe8
 Description:  Intel Ethernet library
 
 Package: kmod-libphy
@@ -2328,10 +2341,10 @@ Provides: kmod-libphy-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 70191
+Installed-Size: 70189
 Filename: kmod-libphy_6.18.65-1_x86_64.ipk
-Size: 68639
-SHA256sum: d5747312ce948ec15d5e9e92ec2a676442da6aedbd69f98e0fa7ddf319dc3a64
+Size: 68656
+SHA256sum: 071763eb5a56ac25609e17fd6c0b87af05ca93da0e5f241219521daf96ee4cc8
 Description:  PHY library
 
 Package: kmod-loop
@@ -2341,10 +2354,10 @@ Provides: kmod-loop-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 219
+Installed-Size: 221
 Filename: kmod-loop_6.18.65-1_x86_64.ipk
-Size: 960
-SHA256sum: c1ad5390febe884829eb835e83d2ae2ccca66fa36677592f8d871eb6b6f0dcc6
+Size: 961
+SHA256sum: fd929eafac84d31b240833bc7c12bc30926af2d74a98f0dce05ead9d0b1cb9b5
 Description:  Kernel module for loopback device support
 
 Package: kmod-mac80211
@@ -2354,10 +2367,10 @@ Provides: kmod-mac80211-any
 License: GPL-2.0-only
 Section: kernel
 Architecture: x86_64
-Installed-Size: 636565
+Installed-Size: 636569
 Filename: kmod-mac80211_6.18.65+6.18.39-7_x86_64.ipk
-Size: 622517
-SHA256sum: 2096588bacece6abab2ca85cfba2e47b0c424a894663aada03a561d06f3b224c
+Size: 622576
+SHA256sum: e0eaff263212ab3e1e51059470417a5336d4daf326896a44145b6e28d46ef40f
 Description:  Generic IEEE 802.11 Networking Stack (mac80211)
 
 Package: kmod-macsec
@@ -2367,10 +2380,10 @@ Provides: kmod-macsec-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 29203
+Installed-Size: 29196
 Filename: kmod-macsec_6.18.65-1_x86_64.ipk
-Size: 29915
-SHA256sum: c4a9152c99940b9ae5ad6ec6ac01db79ac3dda3699fb8b94aa2b87a628d76db7
+Size: 29899
+SHA256sum: 49004b8abd55bc15e85cffc2f85bbaeb116cf78798c50c6cfc58fa309ff0df9a
 Description:  MACsec is an encryption standard for Ethernet.
 
 Package: kmod-macvlan
@@ -2380,10 +2393,10 @@ Provides: kmod-macvlan-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 13002
+Installed-Size: 12999
 Filename: kmod-macvlan_6.18.65-1_x86_64.ipk
-Size: 13788
-SHA256sum: 0f79f04c32f32de6bef3f844c143d36ceae040fe42a2fcf2b209bc3ccf04f340
+Size: 13799
+SHA256sum: bb4ffbd2c0d25db90eb113b2da1f9143940997e2a25790be73b6414ef1434e6e
 Description:  A kernel module which allows one to create virtual interfaces that
  map packets to or from specific MAC addresses to a particular interface
 
@@ -2394,10 +2407,10 @@ Provides: kmod-mdio-devres-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1830
+Installed-Size: 1827
 Filename: kmod-mdio-devres_6.18.65-1_x86_64.ipk
-Size: 2580
-SHA256sum: 7b64f32eb35dd69dcf52e4527836619427db7391900e4e6379c6e2349d880117
+Size: 2571
+SHA256sum: 185a8e78ac3cf9740ab468df23797aa418fd14de27072c98583a5c746d89a149
 Description:  Supports MDIO device registration
 
 Package: kmod-mdio
@@ -2407,10 +2420,10 @@ Provides: kmod-mdio-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3565
+Installed-Size: 3563
 Filename: kmod-mdio_6.18.65-1_x86_64.ipk
-Size: 4329
-SHA256sum: 815c0e494680baf833c41819273320e463339503b43373dc2eefd6cd7353e51b
+Size: 4326
+SHA256sum: 2ab9fc2bf31eb6c643fe4c716db449e1503ec36283c74e204217807acae510d4
 Description:  Kernel modules for MDIO (clause 45) PHY support
 
 Package: kmod-mii
@@ -2420,10 +2433,10 @@ Provides: kmod-mii-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5242
+Installed-Size: 5240
 Filename: kmod-mii_6.18.65-1_x86_64.ipk
-Size: 5946
-SHA256sum: 443080ccf90e4a649effa47282c48e7ba991c3cc97c4f62c8b7eff03fa014454
+Size: 5940
+SHA256sum: 5f025b8a5751a2e69e92358d4e396be25e8d06b46031f59ef82cdb4378f8a833
 Description:  MII library
 
 Package: kmod-mlx4-core
@@ -2433,10 +2446,10 @@ Provides: kmod-mlx4-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 270985
+Installed-Size: 270984
 Filename: kmod-mlx4-core_6.18.65-1_x86_64.ipk
-Size: 268591
-SHA256sum: 5efd625b16c02c6f94b6219a4e9d8969a44048552377d7b3624b0f9f3a2e5ebc
+Size: 268594
+SHA256sum: 650a201f10ccfafa480ba6ef05f77b811090894be116dd27f124aa4cacef29ce
 Description:  Supports Mellanox ConnectX-3 series and previous cards
 
 Package: kmod-mlx5-core
@@ -2446,10 +2459,10 @@ Provides: kmod-mlx5-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 537705
+Installed-Size: 537703
 Filename: kmod-mlx5-core_6.18.65-1_x86_64.ipk
-Size: 529549
-SHA256sum: 940b0aa52ac8e1645f55bab57bec3a0eee5b01ee4abb9bc392e619f78ad1eb29
+Size: 529531
+SHA256sum: 24386e9d8a6b3958418aa7394942c2263cefd538c638cb6711a870cbaaee7316
 Description:  Supports Mellanox Connect-IB/ConnectX-4 series and later cards
 
 Package: kmod-mlxfw
@@ -2459,10 +2472,10 @@ Provides: kmod-mlxfw-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 10973
+Installed-Size: 10969
 Filename: kmod-mlxfw_6.18.65-1_x86_64.ipk
-Size: 11731
-SHA256sum: 9dfd36eebee0a56c897ef0b8cbc46c15128b73f989d352412375f9f302d3fc6c
+Size: 11730
+SHA256sum: 206ad1a29975e46949a7dd7a758edf1fe6f996c8a4cd802c4f6b657ba9e437b7
 Description:  This driver supports Mellanox Technologies Firmware
  flashing common logic.
 
@@ -2475,8 +2488,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 227
 Filename: kmod-mmc_6.18.65-1_x86_64.ipk
-Size: 965
-SHA256sum: 82219a1e172e971245cebd3aa149221acd57beffd54df8eb4c32ad7bcdf1ef83
+Size: 963
+SHA256sum: 9621de61ad9587ac5113ad2090e151cbc43637462ba324306246e5dca04008f4
 Description:  Kernel support for MMC/SD cards
 
 Package: kmod-mppe
@@ -2486,10 +2499,10 @@ Provides: kmod-mppe-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4966
+Installed-Size: 4964
 Filename: kmod-mppe_6.18.65-1_x86_64.ipk
-Size: 5718
-SHA256sum: 4df8a93c81d7b070a01df1c2faffd8775a32bc464c86ea0939e74393f187047d
+Size: 5708
+SHA256sum: bf32c5356721aa5e8822bed83b16e909491309028430c69bc0619717af73cb03
 Description:  Kernel modules for Microsoft PPP compression/encryption
 
 Package: kmod-mt76-core
@@ -2499,10 +2512,10 @@ Provides: kmod-mt76-core-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 91278
+Installed-Size: 91277
 Filename: kmod-mt76-core_6.18.65+2026-09-01-be5ce791-2_x86_64.ipk
-Size: 91119
-SHA256sum: bf6342d62b4cede9a19723e7355929508a32aa3010c5206a42a7da5fcfc8adb3
+Size: 91109
+SHA256sum: e078960d24a798598563e0499cc61d7c07b174ca14a6bbf14a0ff8608d266fe4
 Description:  MediaTek MT76xx wireless driver
 
 Package: kmod-mt76x02-common
@@ -2512,10 +2525,10 @@ Provides: kmod-mt76x02-common-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 62788
+Installed-Size: 62786
 Filename: kmod-mt76x02-common_6.18.65+2026-09-01-be5ce791-2_x86_64.ipk
-Size: 63294
-SHA256sum: 2e50914221d744ddee7f15c06cd9e233b157503fa6c6c6a6afa7ee087a98098d
+Size: 63273
+SHA256sum: 1bdc831f4a5a65ae4de8654fc7eaa6f852c343e89a5cb8265351f05139df6bb3
 Description:  MediaTek MT76x0/MT76x2 wireless driver common code
 
 Package: kmod-mt76x2-common
@@ -2525,10 +2538,10 @@ Provides: kmod-mt76x2-common-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 101882
+Installed-Size: 101883
 Filename: kmod-mt76x2-common_6.18.65+2026-09-01-be5ce791-2_x86_64.ipk
-Size: 102666
-SHA256sum: 258de4ea767e8756e15c9d7d0945234dbdd82b1fc7d1d88420503f2addc7671f
+Size: 102663
+SHA256sum: 01fa9aa6eda31a60ea813c4b5e74c44c1e695a2c0c5d21fb300e01a3af250f5e
 Description:  MediaTek MT76x2 wireless driver common code
 
 Package: kmod-mt76x2
@@ -2538,10 +2551,10 @@ Provides: kmod-mt76x2-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 37687
+Installed-Size: 37682
 Filename: kmod-mt76x2_6.18.65+2026-09-01-be5ce791-2_x86_64.ipk
 Size: 38392
-SHA256sum: 1d706dfeb0034a379ab0b82f7751b794228937f5281302478c1215c6bffc5674
+SHA256sum: 55175248b110089bde8c527c29ab0a3e5daff351e9a634bf2f5f3d39319eb145
 Description:  MediaTek MT76x2 wireless driver
 
 Package: kmod-nf-conntrack-netlink
@@ -2553,8 +2566,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 22324
 Filename: kmod-nf-conntrack-netlink_6.18.65-1_x86_64.ipk
-Size: 23085
-SHA256sum: 3f17b31e925895ee0c479917c52f3860333e2e6d989ae32f8fa04dacca908ad2
+Size: 23095
+SHA256sum: eabc3b5fdba24d1d7d529b8b95a06d373d027f06603c9be7eef546bf0a143e36
 Description:  Kernel modules support for a netlink-based connection tracking
  userspace interface
 
@@ -2567,8 +2580,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nf-conntrack6_6.18.65-1_x86_64.ipk
-Size: 837
-SHA256sum: bc62301e50d0fcda7fb0c617d1b0e7db17fdfd430db9d2d7a0fca1e9ebdc7e40
+Size: 842
+SHA256sum: f77250fcd5d491a1ba8139e4f9998d1d85127f7803f85fd0898da56e6149378a
 Description:  Netfilter IPv6 connection tracking
 
 Package: kmod-nf-conntrack
@@ -2578,10 +2591,10 @@ Provides: kmod-nf-conntrack-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 71724
+Installed-Size: 71722
 Filename: kmod-nf-conntrack_6.18.65-1_x86_64.ipk
-Size: 71646
-SHA256sum: 4fc711a8f59ab8f82df32c357c7f6e7213b10e40afcb2576b0915b7cc2f991e2
+Size: 71656
+SHA256sum: 540882c89c13df4cad1f8cacae6f273852ffbe23ee12e715a1bc169084f23832
 Description:  Netfilter connection tracking
 
 Package: kmod-nf-flow
@@ -2591,10 +2604,10 @@ Provides: kmod-nf-flow-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 27132
+Installed-Size: 27125
 Filename: kmod-nf-flow_6.18.65-1_x86_64.ipk
-Size: 27875
-SHA256sum: 076f524d33241969ddf94695f240edf661fd338a500ba0718700234398501972
+Size: 27870
+SHA256sum: 9d9ca1e78fb0e04ea4385a3bbe4e123c477a19c363c1133fd288824b61198675
 Description:  Netfilter flowtable support
 
 Package: kmod-nf-ipt6
@@ -2606,8 +2619,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nf-ipt6_6.18.65-1_x86_64.ipk
-Size: 829
-SHA256sum: c804e440143d86ef4c097d9a36eb8bb286aebca007f455f769cd4c67872a3834
+Size: 825
+SHA256sum: f01aeac9936395fb19482ef76a787e72dcecb4e99b09fec3b6b8797fc109571e
 Description:  Ip6tables core
 
 Package: kmod-nf-ipt
@@ -2619,8 +2632,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nf-ipt_6.18.65-1_x86_64.ipk
-Size: 822
-SHA256sum: 84bd1c9e38a41f86bd4fddf1362a2125f37254e3964af4f8e5c820fc3a0db2c5
+Size: 825
+SHA256sum: a980f5e42ca311baec92cdbc3d34f64b314b807c6a5796e13690c3134582267c
 Description:  Iptables core
 
 Package: kmod-nf-ipvs
@@ -2630,10 +2643,10 @@ Provides: kmod-nf-ipvs-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 128020
+Installed-Size: 128018
 Filename: kmod-nf-ipvs_6.18.65-1_x86_64.ipk
-Size: 126849
-SHA256sum: ad10760a19443e72f72e15349abaed1f125e5a099deb8bcd6cd450cbecb60e4a
+Size: 126859
+SHA256sum: 54a6d8c250ee4d6c0ad407d4ae9d41a9ce8bbb30f8cbab6b941243fa5e9fc75d
 Description:  IPVS (IP Virtual Server) implements transport-layer load balancing inside
  the Linux kernel so called Layer-4 switching.
 
@@ -2647,7 +2660,7 @@ Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nf-log6_6.18.65-1_x86_64.ipk
 Size: 832
-SHA256sum: b646a6be82dc033b6b69a64c85988ca9381efe6bd4d7a34ac3c6764759dfce36
+SHA256sum: 979ff5c0e0bdf38ef1d87ea5a1adc381c1d30ab78d16fd19ecfc0396c3d3e4ea
 Description:  Netfilter IPV6 Logging
 
 Package: kmod-nf-log
@@ -2657,10 +2670,10 @@ Provides: kmod-nf-log-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 9156
+Installed-Size: 9153
 Filename: kmod-nf-log_6.18.65-1_x86_64.ipk
-Size: 9888
-SHA256sum: 1316ba0685068edf5d060520e8465f7c349bf85d1256facf6a6dd599694cb1c6
+Size: 9894
+SHA256sum: 6711cd5d10b44ceebf9461d50d58149ba9a09d91c454850af98dcef218ced339
 Description:  Netfilter Logging
 
 Package: kmod-nf-nat6
@@ -2672,8 +2685,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nf-nat6_6.18.65-1_x86_64.ipk
-Size: 831
-SHA256sum: 7eac6832e323a26440b2d67f16fcadeb5185979afa7f589027c05ce9ec7a33af
+Size: 833
+SHA256sum: 2496e7f2893a23f965f29602f40c4d7e83f2c8a08ed20b3674f1d7863002b2b4
 Description:  Netfilter IPV6-NAT
 
 Package: kmod-nf-nat
@@ -2683,10 +2696,10 @@ Provides: kmod-nf-nat-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 24087
+Installed-Size: 24082
 Filename: kmod-nf-nat_6.18.65-1_x86_64.ipk
-Size: 24737
-SHA256sum: 77777159061f7b117660359560bb2114c96c318b8dcd9f0cd2b8fbde56aa85c1
+Size: 24734
+SHA256sum: c5165d78f0b536f1f9f2d174997b0995ccba3f6231651c779b9e6452df110324
 Description:  Netfilter NAT
 
 Package: kmod-nf-nathelper-extra
@@ -2696,10 +2709,10 @@ Provides: kmod-nf-nathelper-extra-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 78371
+Installed-Size: 78369
 Filename: kmod-nf-nathelper-extra_6.18.65-1_x86_64.ipk
-Size: 79152
-SHA256sum: 28e1c64a90d19f1d8e1bb985ce6072930cfb95957564ec9ee560192ef575d1c5
+Size: 79165
+SHA256sum: 5db301266183a38f082821db3b16b6eefeca874ecdcb8d5474c11adca8d3bea0
 Description:  Extra Netfilter (IPv4) Conntrack and NAT helpers
  Includes:
  - amanda
@@ -2720,10 +2733,10 @@ Provides: kmod-nf-nathelper-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7363
+Installed-Size: 7360
 Filename: kmod-nf-nathelper_6.18.65-1_x86_64.ipk
-Size: 8146
-SHA256sum: 5cea731c26ef74895d542514663d6f60193d75f51873a4eb16784dcd4a6f3082
+Size: 8136
+SHA256sum: d97eb49ff9c6df71d600a44dd4572b2ea99db88054803b1fb61b6802e383ec04
 Description:  Default Netfilter (IPv4) Conntrack and NAT helpers
  Includes:
  - ftp
@@ -2735,10 +2748,10 @@ Provides: kmod-nf-reject6-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4819
+Installed-Size: 4818
 Filename: kmod-nf-reject6_6.18.65-1_x86_64.ipk
-Size: 5573
-SHA256sum: 119d680afe538b12cb62021878046fecd374d87e2f15279f3f6d8d761f676767
+Size: 5581
+SHA256sum: 4adc0a8d03ff474738d4cb980271d1db259bc88539d999cd63fe9e4181d69275
 Description:  Netfilter IPv6 reject support
 
 Package: kmod-nf-reject
@@ -2748,10 +2761,10 @@ Provides: kmod-nf-reject-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4541
+Installed-Size: 4537
 Filename: kmod-nf-reject_6.18.65-1_x86_64.ipk
-Size: 5294
-SHA256sum: 2fb4be78dfea884e0511481de5ff1ef8ec0a9cae1625abe7841c3bcdef119592
+Size: 5291
+SHA256sum: 964c5ade4d361175e88eb983222e8952a6f36ad485ce4be13684dfd5a653a314
 Description:  Netfilter IPv4 reject support
 
 Package: kmod-nf-socket
@@ -2761,10 +2774,10 @@ Provides: kmod-nf-socket-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3077
+Installed-Size: 3074
 Filename: kmod-nf-socket_6.18.65-1_x86_64.ipk
 Size: 3823
-SHA256sum: 22379bd0b22b2b072dd7f7f321c66d7e80028e69b18bcaab87fbec4990e077ae
+SHA256sum: 9201eda5cb4f678b34bb6c1e53f5db982abf18802e96b6f05438e74c003f5d41
 Description:  Netfilter socket lookup support
 
 Package: kmod-nf-tproxy
@@ -2774,10 +2787,10 @@ Provides: kmod-nf-tproxy-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3932
+Installed-Size: 3930
 Filename: kmod-nf-tproxy_6.18.65-1_x86_64.ipk
-Size: 4647
-SHA256sum: eedc3b94439280e790f3007d3fb261826a31b4dd2b50fa64e7b4c98a9ed45cb9
+Size: 4644
+SHA256sum: d7c2339e23d586f3304134270ca4cff4f3399fdeb61b6a01d478cd6685de6c50
 Description:  Netfilter tproxy support
 
 Package: kmod-nfnetlink
@@ -2787,10 +2800,10 @@ Provides: kmod-nfnetlink-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7787
+Installed-Size: 7784
 Filename: kmod-nfnetlink_6.18.65-1_x86_64.ipk
-Size: 8556
-SHA256sum: 6555aee95fd60597894c2ec59bc4f9acc95836e1fcea431f4b56dcf5de3bf00c
+Size: 8552
+SHA256sum: fdde1bbd6ef952c0bab5f5d4d947829e665cb1647575311dddc56cac5013703b
 Description:  Kernel modules support for a netlink-based userspace interface
 
 Package: kmod-nft-core
@@ -2800,10 +2813,10 @@ Provides: kmod-nft-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 196544
+Installed-Size: 196539
 Filename: kmod-nft-core_6.18.65-1_x86_64.ipk
-Size: 194718
-SHA256sum: 86df3b4384ffeb1a1b2ef9405e045657325803653e642d484dfaa0b5f7a1fa84
+Size: 194637
+SHA256sum: 05216db997e2d85053b052abc4d1c9ca994ad9952b5d9139dfa8dc3d8eda3fae
 Description:  Kernel module support for nftables
 
 Package: kmod-nft-fib
@@ -2813,10 +2826,10 @@ Provides: kmod-nft-fib-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 11205
+Installed-Size: 11201
 Filename: kmod-nft-fib_6.18.65-1_x86_64.ipk
-Size: 11963
-SHA256sum: 3e369b2b2349d9e572cd76ee404c613c02f1928f11eef6299bb06e3912ffaae3
+Size: 11966
+SHA256sum: 671b0b7dc3384e5e7a938c7a46d4ced17e4371224a49f72ac275913f29adf61b
 Description:  Netfilter nf_tables fib support
 
 Package: kmod-nft-fullcone
@@ -2825,10 +2838,10 @@ Depends: kernel (=6.18.65-1-f3912b99aae5f73fb79d2e83c6604518), kmod-nft-nat
 Provides: kmod-nft-fullcone-any
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12589
+Installed-Size: 12587
 Filename: kmod-nft-fullcone_6.18.65+2023-05-17-07d93b62-3_x86_64.ipk
-Size: 13397
-SHA256sum: 9da708013bb9d59c22d6f29c5b5885f09af7046d082cda1f418d22cb82ef879e
+Size: 13390
+SHA256sum: 6a9e591273866645e8697eeca35e6384b7bb3389917ed173092bb50304837e4c
 Description:  Netfilter nf_tables fullcone support
 
 Package: kmod-nft-nat6
@@ -2840,8 +2853,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nft-nat6_6.18.65-1_x86_64.ipk
-Size: 845
-SHA256sum: 327776b2fd3a0979805fb7fc5f8aeea45ce24c3bad5e89150ff41b7e2e0f12d0
+Size: 841
+SHA256sum: 4b95786faba3a4d0197521c2287690834cca063193fb52e643223d1218c44c7b
 Description:  Netfilter nf_tables IPv6-NAT support
 
 Package: kmod-nft-nat
@@ -2851,10 +2864,10 @@ Provides: kmod-nft-nat-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 9119
+Installed-Size: 9116
 Filename: kmod-nft-nat_6.18.65-1_x86_64.ipk
-Size: 9875
-SHA256sum: f8d6603ecf30d03647607ce17da5f62b891c6c31f84d0a449134e2f596606926
+Size: 9858
+SHA256sum: 8bbb740166f8d5f261b5dd2e5d87651b6a3351390ace714b1ba84d5851f31c40
 Description:  Netfilter nf_tables NAT support
 
 Package: kmod-nft-offload
@@ -2864,10 +2877,10 @@ Provides: kmod-nft-offload-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7168
+Installed-Size: 7164
 Filename: kmod-nft-offload_6.18.65-1_x86_64.ipk
-Size: 7949
-SHA256sum: 0a5988cde443fbe41eb0cb7670611e2c55bb05b2353b7efc8407345612866635
+Size: 7944
+SHA256sum: 541fec5aea1c7516509ba7546aa235334bff5d5af05f2bda80f36089673f74a2
 Description:  Netfilter nf_tables routing/NAT offload support
 
 Package: kmod-nft-socket
@@ -2877,10 +2890,10 @@ Provides: kmod-nft-socket-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4400
+Installed-Size: 4395
 Filename: kmod-nft-socket_6.18.65-1_x86_64.ipk
-Size: 5162
-SHA256sum: 1a304d50338f41392500fb81639e7f772d35a94f1c096298e436ab6e70d681b6
+Size: 5151
+SHA256sum: 484aeb2bd4762466dcb858afa8226969e27aa5d368b76223ce185df07e67c698
 Description:  Netfilter nf_tables socket support
 
 Package: kmod-nft-tproxy
@@ -2890,10 +2903,10 @@ Provides: kmod-nft-tproxy-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 5002
+Installed-Size: 5000
 Filename: kmod-nft-tproxy_6.18.65-1_x86_64.ipk
-Size: 5772
-SHA256sum: 75e072d596b9a27579fb918cb87c11e0314360eb1672733ab6e6cf9966b5c9d5
+Size: 5774
+SHA256sum: fecbcb5351d2fa6b6ad85d644ce1219a42d9a0b227a2abf83c43cbbd0c816a2f
 Description:  Netfilter nf_tables tproxy support
 
 Package: kmod-nls-base
@@ -2905,8 +2918,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 95
 Filename: kmod-nls-base_6.18.65-1_x86_64.ipk
-Size: 848
-SHA256sum: 64e234d17a89eb3e82dc21f06c5150032021f0e089602155c7cc581d4d018b8e
+Size: 841
+SHA256sum: 915ca0a1b871e86fa426038dbf49ea254f1116bd19a4ce8654fff404c85e58ae
 Description:  Kernel module for NLS (Native Language Support)
 
 Package: kmod-nls-cp437
@@ -2916,10 +2929,10 @@ Provides: kmod-nls-cp437-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2539
+Installed-Size: 2536
 Filename: kmod-nls-cp437_6.18.65-1_x86_64.ipk
-Size: 3313
-SHA256sum: 72e3f284e2e8f4069aee733e9aa7de03ca6d757cb9e4a32e1d0903a0cdf57b87
+Size: 3318
+SHA256sum: 58cfe47d857f33d9a4ea288cb62647874ce4b13753deb7df1a9c3dd6ccf93d67
 Description:  Kernel module for NLS Codepage 437 (United States, Canada)
 
 Package: kmod-nls-cp936
@@ -2929,10 +2942,10 @@ Provides: kmod-nls-cp936-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 86146
+Installed-Size: 86143
 Filename: kmod-nls-cp936_6.18.65-1_x86_64.ipk
-Size: 86831
-SHA256sum: 3c414c92447663006918d7d546459334f8cebe37e0dc122309c1fa3bd798be92
+Size: 86838
+SHA256sum: 15b0d8b743298c6becd56c25b7b6812cc7ccae5c86c6eb6f43bc07a0c8209ffd
 Description:  Kernel module for NLS Codepage 936 (Simplified Chinese)
 
 Package: kmod-nls-iso8859-1
@@ -2942,10 +2955,10 @@ Provides: kmod-nls-iso8859-1-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 2223
+Installed-Size: 2220
 Filename: kmod-nls-iso8859-1_6.18.65-1_x86_64.ipk
-Size: 2982
-SHA256sum: 1e579cb8bb28e2128aa492cf046cfe2b69ba0424a1835705c02ce370e8613211
+Size: 2980
+SHA256sum: f54a953aad8f9c79c0c54b24221911a050b85e91d54cce2892977b30e2d71316
 Description:  Kernel module for NLS ISO 8859-1 (Latin 1)
 
 Package: kmod-nls-ucs2-utils
@@ -2955,10 +2968,10 @@ Provides: kmod-nls-ucs2-utils-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1128
+Installed-Size: 1130
 Filename: kmod-nls-ucs2-utils_6.18.65-1_x86_64.ipk
-Size: 1898
-SHA256sum: 8f55e94866a09abd12a7738ed194160a35ff7eaffcf0b2da215aff8dbac4adcf
+Size: 1900
+SHA256sum: 7416422a8e527de94a54ea80690689f65c0037d0c42f653a7753e9a8a01dbf3a
 Description:  UCS-2 common library
 
 Package: kmod-nls-utf8
@@ -2968,10 +2981,10 @@ Provides: kmod-nls-utf8-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1491
+Installed-Size: 1489
 Filename: kmod-nls-utf8_6.18.65-1_x86_64.ipk
-Size: 2238
-SHA256sum: be0f3c9ff9bc27f186c30f80bb8da2a50ab990a1d78d34defc9c64844770663b
+Size: 2235
+SHA256sum: f831631881b9d0341973f7ea2abf2f7a82436dd9a1471dc3696ddf03d52623cf
 Description:  Kernel module for NLS UTF-8
 
 Package: kmod-oaf
@@ -2980,10 +2993,10 @@ Depends: kernel (=6.18.65-1-f3912b99aae5f73fb79d2e83c6604518), kmod-nf-conntrack
 Provides: kmod-oaf-any
 Section: kernel
 Architecture: x86_64
-Installed-Size: 1056133
+Installed-Size: 1056132
 Filename: kmod-oaf_6.18.65-1_x86_64.ipk
-Size: 1045329
-SHA256sum: 247d432820f8118a2f6f8db20c08573b95123f5bf1043ad95d047e40ecf12e96
+Size: 1045299
+SHA256sum: 1293e614544e2fc2825dce391cf587537ea29b849364bd4652eebb797c5d3787
 Description:  oaf netfilter module 
 
 Package: kmod-oid-registry
@@ -2993,23 +3006,23 @@ Provides: kmod-oid-registry-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4443
+Installed-Size: 4439
 Filename: kmod-oid-registry_6.18.65-1_x86_64.ipk
-Size: 5180
-SHA256sum: d8aa5d075ed389bf6598bd5bb18ae78158bb19888d7c6edc3227bbff5dae37f2
+Size: 5179
+SHA256sum: 2757c0767f9a9af1fa69ced400f0ef16660ec9d5a29acdd6832a9d4ad9727942
 Description:  Object identifier registry
 
 Package: kmod-ovpn-backports
-Version: 6.18.65+7.0.0.2026032400-6
+Version: 6.18.65+7.0.0.2026032400-7
 Depends: kernel (=6.18.65-1-f3912b99aae5f73fb79d2e83c6604518), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-gcm, kmod-crypto-chacha20poly1305, kmod-crypto-lib-chacha20, kmod-crypto-lib-poly1305
 Provides: kmod-ovpn-backports-any
 License: GPL-2.0-only
 Section: kernel
 Architecture: x86_64
-Installed-Size: 37778
-Filename: kmod-ovpn-backports_6.18.65+7.0.0.2026032400-6_x86_64.ipk
-Size: 38505
-SHA256sum: 6d550904987d397f031c81371d3d19fd2a9cc74aea853943de4a39eb1251cda3
+Installed-Size: 37867
+Filename: kmod-ovpn-backports_6.18.65+7.0.0.2026032400-7_x86_64.ipk
+Size: 38613
+SHA256sum: e16c8053f6347e2b19e193b26c127b80e9206658b77185e99f2fd9b41a27f231
 Description:  This module enhances the performance of the OpenVPN userspace software
  by offloading the data channel processing to kernelspace.
 
@@ -3020,10 +3033,10 @@ Provides: kmod-pcnet32-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 23671
+Installed-Size: 23669
 Filename: kmod-pcnet32_6.18.65-1_x86_64.ipk
-Size: 24337
-SHA256sum: abc0b577ead9301a693b124da26687f9d821c3a8ceadcbad1988d4205f11af93
+Size: 24325
+SHA256sum: a55f29026a35304996f3fc727febc1b289eaaf3ae9e7e4d5d988ce6aaf907861
 Description:  Kernel modules for AMD PCnet32 Ethernet adapters
 
 Package: kmod-ppp
@@ -3033,10 +3046,10 @@ Provides: kmod-ppp-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 32682
+Installed-Size: 32679
 Filename: kmod-ppp_6.18.65-1_x86_64.ipk
-Size: 33332
-SHA256sum: 310476d4a63824436a1f42a8d1c248954591775b102e67828418b16436991f3e
+Size: 33331
+SHA256sum: 6c55cba6cf7a2a2fe720cd2d20e381015a97b220091d93dedaf2381c445f8f87
 Description:  Kernel modules for PPP support
 
 Package: kmod-pppoe
@@ -3046,10 +3059,10 @@ Provides: kmod-pppoe-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 10041
+Installed-Size: 10037
 Filename: kmod-pppoe_6.18.65-1_x86_64.ipk
-Size: 10821
-SHA256sum: a2db162e8fc1d1fd6d13d6b57b0020a57b56708d765cbc6007fc2984129fd2de
+Size: 10817
+SHA256sum: 52b6c63d7a5d4090db377c6609de61d41e376c34909047cca60448ec5e1ec631
 Description:  Kernel module for PPPoE (PPP over Ethernet) support
 
 Package: kmod-pppol2tp
@@ -3059,10 +3072,10 @@ Provides: kmod-pppol2tp-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12642
+Installed-Size: 12639
 Filename: kmod-pppol2tp_6.18.65-1_x86_64.ipk
-Size: 13404
-SHA256sum: 2b601188beaf23d2ccbb4bd13b1cf41a3daf8e6790e582d7df3ffb1775eab650
+Size: 13402
+SHA256sum: 1ccd11ee7a94f6ded5903f1605348e4233acb9d8985afeba10e4439607ef5c2b
 Description:  Kernel modules for PPPoL2TP (PPP over L2TP) support
 
 Package: kmod-pppox
@@ -3074,8 +3087,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 3181
 Filename: kmod-pppox_6.18.65-1_x86_64.ipk
-Size: 3934
-SHA256sum: 69296cbcce4906eeee66a83193ae79049e2c668f5cf6bed833ca8c4123279cae
+Size: 3926
+SHA256sum: d58c808ee7f412192a4c90f744906e2d1d333bc059c590cd4444b80722209fad
 Description:  Kernel helper module for PPPoE and PPTP support
 
 Package: kmod-pps
@@ -3085,10 +3098,10 @@ Provides: kmod-pps-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 223
+Installed-Size: 222
 Filename: kmod-pps_6.18.65-1_x86_64.ipk
-Size: 1018
-SHA256sum: de69772ba6136edad6c79a65b4d51b47dc0dd4530c62630163c787b6aa65966a
+Size: 1020
+SHA256sum: bc2ef330ef51036afda712ba20bfea9542ca765e6868e3bccfa5a78a0d1e47e1
 Description:  PPS (Pulse Per Second) is a special pulse provided by some GPS
  antennae. Userland can use it to get a high-precision time
  reference.
@@ -3100,10 +3113,10 @@ Provides: kmod-pptp-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7163
+Installed-Size: 7159
 Filename: kmod-pptp_6.18.65-1_x86_64.ipk
-Size: 7949
-SHA256sum: e863cf092bf4dd8fc76c9374150b6eacb98136c5c83d72855662ecf3c7e257bb
+Size: 7946
+SHA256sum: 86535bab03975d45428cac5f6332f4e45d201ebebced636615e92aa56a571d61
 Description:  PPtP support
 
 Package: kmod-ptp
@@ -3115,8 +3128,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 218
 Filename: kmod-ptp_6.18.65-1_x86_64.ipk
-Size: 1004
-SHA256sum: 9d28064aad693b5f8d2ea1c9aa969ec97f9f6f3ead06a88b3accb68f0665d969
+Size: 1008
+SHA256sum: 91b2a36ff41e90e4468ed1f11fda5e201110bf0e99a68784f35809e2c8616739
 Description:  The IEEE 1588 standard defines a method to precisely
  synchronize distributed clocks over Ethernet networks.
 
@@ -3127,10 +3140,10 @@ Provides: kmod-r8169, kmod-r8101-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 95314
+Installed-Size: 95315
 Filename: kmod-r8101_6.18.65+1.039.00-1_x86_64.ipk
-Size: 93214
-SHA256sum: 1d26c00853bd3c908020a43ce04f25da7a2fae5659f3a47fbeb4115672474737
+Size: 93209
+SHA256sum: a6af3237c606bf19a0213b7b6cac867db3321f3c3b97603d1ec9af304199a67b
 Description:  Realtek RTL8101 PCI Fast Ethernet driver
 
 Package: kmod-r8125-rss
@@ -3141,10 +3154,10 @@ Provides: kmod-r8169, kmod-r8125-rss-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 125235
+Installed-Size: 125227
 Filename: kmod-r8125-rss_6.18.65+9.016.01-1_x86_64.ipk
-Size: 124067
-SHA256sum: ddf21c26a5e25b58c56c52fae15f082277a11dcd105078fef06f2932f9968cdf
+Size: 124063
+SHA256sum: dc0f1a171b6baa9dec31188b43f384230e7d09cbcefc36a2deb83d0ef36da9c3
 Description:  Realtek RTL8125 PCI 2.5 Gigabit Ethernet driver (RSS)
 
 Package: kmod-r8125
@@ -3154,10 +3167,10 @@ Provides: kmod-r8169, kmod-r8125-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 123215
+Installed-Size: 123211
 Filename: kmod-r8125_6.18.65+9.016.01-1_x86_64.ipk
-Size: 121636
-SHA256sum: c91be556197f9a2880bb4b1e10761ee815fc5e4df05d6253f19e3a20f1d209f1
+Size: 121619
+SHA256sum: db9876cba0d941f91784ccc29069e8064539d2f1b86417e9fa125e314670ecb4
 Description:  Realtek RTL8125 PCI 2.5 Gigabit Ethernet driver
 
 Package: kmod-r8126-rss
@@ -3168,10 +3181,10 @@ Provides: kmod-r8169, kmod-r8126-rss-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 91609
+Installed-Size: 91606
 Filename: kmod-r8126-rss_6.18.65+10.016.00-1_x86_64.ipk
-Size: 91513
-SHA256sum: 3c0c20e71706f232c34480a7b63aa80d9b267724eb166844796bab42b60dfbb6
+Size: 91504
+SHA256sum: bb4c0b5674bb6dcc0374091d9ee26b0c261253ac1357e7f2c7c0214aec3af876
 Description:  Realtek RTL8126 PCI 5 Gigabit Ethernet driver (RSS)
 
 Package: kmod-r8168
@@ -3181,10 +3194,10 @@ Provides: kmod-r8168-any, kmod-r8169-any
 License: GPLv2
 Section: kernel
 Architecture: x86_64
-Installed-Size: 247821
+Installed-Size: 247822
 Filename: kmod-r8168_6.18.65+8.056.02-1_x86_64.ipk
-Size: 235805
-SHA256sum: 0622b741f6597990eddeb2df5899899d4d367ff898176f33b7396bad473626ca
+Size: 235790
+SHA256sum: 7669da43b155fb56bf14120e00dfe43a4eb5a3bb00c9adf0b45cf902dbcd9bd3
 Description:  Realtek RTL8168 PCI Gigabit Ethernet driver
 
 Package: kmod-sched-bpf
@@ -3194,10 +3207,10 @@ Provides: kmod-sched-bpf-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12242
+Installed-Size: 12239
 Filename: kmod-sched-bpf_6.18.65-1_x86_64.ipk
-Size: 13002
-SHA256sum: 18c77aba30b03332530108d653b9f78f84740ac16dbabe6f9098981a7c99be23
+Size: 13000
+SHA256sum: f91c6af6f6aa7fd94a20142dd13a79f3520096e2954f22693841c5253141c920
 Description:  Traffic shaper support for Berkeley Packet Filter
 
 Package: kmod-sched-cake
@@ -3207,10 +3220,10 @@ Provides: kmod-sched-cake-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 22596
+Installed-Size: 22592
 Filename: kmod-sched-cake_6.18.65-1_x86_64.ipk
-Size: 23341
-SHA256sum: fc68b3b77282fd7a30be0cd98d53cac38f77da3affb1cd89d42d6977ad769491
+Size: 23335
+SHA256sum: b2a4bc28d8c7f2535da90a7305e925467a14d74d58cac6722a6275e5eba50890
 Description:  Common Applications Kept Enhanced fq_codel/blue derived shaper
 
 Package: kmod-sched-core
@@ -3220,10 +3233,10 @@ Provides: kmod-sched-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 93655
+Installed-Size: 93654
 Filename: kmod-sched-core_6.18.65-1_x86_64.ipk
-Size: 94293
-SHA256sum: 8245e4f3d152a1b51b87328a9b259d4f21ca1ea5c94ce1778a593c56a45cf2bd
+Size: 94303
+SHA256sum: dc83f745d7c75c0107bf7327217392e6204697fe720e043278f206c268b1d9e5
 Description:  Core kernel scheduler support for IP traffic
 
 Package: kmod-scsi-core
@@ -3235,8 +3248,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 237
 Filename: kmod-scsi-core_6.18.65-1_x86_64.ipk
-Size: 970
-SHA256sum: 5319367fbe650cb06bb68265f21fd2e11c41d58fea0fbb427a6522a65c1d5e45
+Size: 976
+SHA256sum: 769e8eb9034b901ec11a8fe9c3f7d05cd46b4c2bc1e37989cade9a63ec377264
 Description:  SCSI device support
 
 Package: kmod-scsi-generic
@@ -3246,10 +3259,10 @@ Provides: kmod-scsi-generic-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 20592
+Installed-Size: 20589
 Filename: kmod-scsi-generic_6.18.65-1_x86_64.ipk
-Size: 21317
-SHA256sum: 514428ade5d70dd5871587dffb645928d5612e43d13fd4b11a8c3d70f180954d
+Size: 21309
+SHA256sum: 774252fb79b75ba799ca87c332d30052e0d8410c075b233bc655a82ff46b76ef
 Description:  Kernel support for SCSI generic
 
 Package: kmod-sit
@@ -3259,10 +3272,10 @@ Provides: kmod-sit-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 14924
+Installed-Size: 14918
 Filename: kmod-sit_6.18.65-1_x86_64.ipk
-Size: 15679
-SHA256sum: 9aa0802d92249e7dd1c5a4009942d890ae4913f4a3ffcdbf1ea937f383e7c95c
+Size: 15677
+SHA256sum: c82ad37d289286641f687fb5c4898be8f923044cff58db979925a012c8fe11ed
 Description:  Kernel modules for IPv6-in-IPv4 tunnelling
 
 Package: kmod-slhc
@@ -3272,10 +3285,10 @@ Provides: kmod-slhc-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 4904
+Installed-Size: 4902
 Filename: kmod-slhc_6.18.65-1_x86_64.ipk
-Size: 5662
-SHA256sum: d59d4580998b0bca4197df9262f78cf4c8840a9dbd346319f341b2f6136b2c84
+Size: 5658
+SHA256sum: 1a156ae1d9eb3a89d8dc1c2568e497a410b7a38cbacde18ae7fa3a4941d0523d
 Description:  Serial Line Header Compression
 
 Package: kmod-tcp-bbr
@@ -3285,10 +3298,10 @@ Provides: kmod-tcp-bbr-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6745
+Installed-Size: 6746
 Filename: kmod-tcp-bbr_6.18.65-1_x86_64.ipk
-Size: 7629
-SHA256sum: c73aab97719f7ca09e06e070e1a1d208efa490ecad3c252ad8ce3adb5699198d
+Size: 7631
+SHA256sum: 77357595901e95f5f749acd296e9163bacafe409c2c1576e147030b16785598b
 Description:  Kernel module for BBR (Bottleneck Bandwidth and RTT) TCP congestion
  control. It requires the fq ("Fair Queue") pacing packet scheduler.
  For kernel 4.13+, TCP internal pacing is implemented as fallback.
@@ -3300,10 +3313,10 @@ Provides: kmod-tg3-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 105474
+Installed-Size: 105473
 Filename: kmod-tg3_6.18.65-1_x86_64.ipk
-Size: 104535
-SHA256sum: 208f67ad94ee90338850a7b5d8659dfb64e0dde6a57186ea1065b03d34f34fbd
+Size: 104521
+SHA256sum: 791b84a944ba4def581705a6aa565e9ce373ec5ada3fb9ad61c0372951098dee
 Description:  Kernel modules for Broadcom Tigon3 Gigabit Ethernet adapters
 
 Package: kmod-tulip
@@ -3313,10 +3326,10 @@ Provides: kmod-tulip-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 98446
+Installed-Size: 98442
 Filename: kmod-tulip_6.18.65-1_x86_64.ipk
-Size: 99025
-SHA256sum: 5fe8e1fa2eaaf95a0243a284897f0c424516af7f150db9f947ce672fd21bf44b
+Size: 99000
+SHA256sum: 1190962e5f5a5f15414637af6a77c543833a6753e99062915ee2d95c812a0ca0
 Description:  Kernel modules for the Tulip family of network cards,
  including DECchip Tulip, DIGITAL EtherWORKS, Winbond W89c840,
  Davicom DM910x/DM980x and ULi M526x controller support.
@@ -3328,10 +3341,10 @@ Provides: kmod-tun-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 33380
+Installed-Size: 33377
 Filename: kmod-tun_6.18.65-1_x86_64.ipk
-Size: 34078
-SHA256sum: d780852c4072824ba36fbc3873c1790c28ae64cd189cdb28cfd0dec2348cd268
+Size: 34075
+SHA256sum: 0d8c3133061aee9fae6468b86c392bf324eb0be4789fc7c473d8c5823dea2ff3
 Description:  Kernel support for the TUN/TAP tunneling device
 
 Package: kmod-udptunnel4
@@ -3341,10 +3354,10 @@ Provides: kmod-udptunnel4-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 10774
+Installed-Size: 10769
 Filename: kmod-udptunnel4_6.18.65-1_x86_64.ipk
-Size: 11541
-SHA256sum: 216909245ec55ceafe5d326c90f7cafcdfb7795c49d198319ec165cef2e67592
+Size: 11539
+SHA256sum: b68eda658e84e2f0bbe4b0b61485d159cab42cd746cdfffb2258b86d27d1da4d
 Description:  IPv4 UDP tunneling support
 
 Package: kmod-udptunnel6
@@ -3354,10 +3367,10 @@ Provides: kmod-udptunnel6-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3550
+Installed-Size: 3548
 Filename: kmod-udptunnel6_6.18.65-1_x86_64.ipk
-Size: 4296
-SHA256sum: 6ccb7787fc02f04c41327142c07498b28905f0bf179e820c3cf26270ef570705
+Size: 4294
+SHA256sum: f77371e8d55c91d77519bf73cde26c7de4aa9f463117d556ba2fdb6ac7e7bb22
 Description:  IPv6 UDP tunneling support
 
 Package: kmod-usb-common
@@ -3369,8 +3382,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 227
 Filename: kmod-usb-common_6.18.65-1_x86_64.ipk
-Size: 947
-SHA256sum: 35f96daf198b2135fae4d065daf4867c793afc7a5bdf94c6b0338438508c78e2
+Size: 950
+SHA256sum: 0f0030d0fe841bd5a8fa5c080d2e04ebd05717eafce488377f9ba85a42cd96bc
 Description:  USB common
 
 Package: kmod-usb-core
@@ -3380,10 +3393,10 @@ Provides: kmod-usb-core-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 223
+Installed-Size: 224
 Filename: kmod-usb-core_6.18.65-1_x86_64.ipk
-Size: 967
-SHA256sum: b00bb08cc49759fb275eee6aed36dae0a5f584d40d717357af34c63816472f65
+Size: 968
+SHA256sum: ce36c00ea77e9e3151dbfd437381afa5d16805db7999aca6b5a6dc23f1773c66
 Description:  Kernel support for USB
 
 Package: kmod-usb-ehci
@@ -3393,10 +3406,10 @@ Provides: kmod-usb-ehci-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 226
+Installed-Size: 227
 Filename: kmod-usb-ehci_6.18.65-1_x86_64.ipk
-Size: 968
-SHA256sum: dd93d9cf8c715e7561037cc6c862b6b1313e4c8e0da1a6380281686f788c5012
+Size: 969
+SHA256sum: 5c95a7ba344a65e185ecc4bc495a1f66800d0c47fef6fadb5cf031a70afb5e9c
 Description:  EHCI controller support
 
 Package: kmod-usb-hid
@@ -3406,10 +3419,10 @@ Provides: kmod-usb-hid-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 180
+Installed-Size: 181
 Filename: kmod-usb-hid_6.18.65-1_x86_64.ipk
 Size: 965
-SHA256sum: 1e953ca8e4064ccce3b1442a4d273c4eaf907f603ee42d4111b261a8750d1b07
+SHA256sum: 687a0f1b0a498a2012babf3bb230c9bd610e61a729385a2063f84e2e72453a12
 Description:  Kernel support for USB HID devices such as keyboards and mice
 
 Package: kmod-usb-net-aqc111
@@ -3419,10 +3432,10 @@ Provides: kmod-usb-net-aqc111-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12212
+Installed-Size: 12210
 Filename: kmod-usb-net-aqc111_6.18.65-1_x86_64.ipk
-Size: 12966
-SHA256sum: 9766d8ace188ebc46c626e70e7124fc40baa0a09401a094cad7df92323378ad8
+Size: 12978
+SHA256sum: df288bf5ed6e8deb5856cab201a0a0d9ea70908125aaba3d84f00509beb3cc70
 Description:  Support for USB-to-Ethernet Aquantia AQtion 5/2.5GbE
 
 Package: kmod-usb-net-asix-ax88179
@@ -3432,10 +3445,10 @@ Provides: kmod-usb-net-asix-ax88179-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12777
+Installed-Size: 12773
 Filename: kmod-usb-net-asix-ax88179_6.18.65-1_x86_64.ipk
-Size: 13510
-SHA256sum: 6763542b2b17b07726e31e7adbb93de54b96153764f0313a7c15ef6287bae016
+Size: 13537
+SHA256sum: 751a5924f94acff5f106b1da24abcfed33449dd27e61ea9f964805d6d7cc773e
 Description:  Kernel module for USB-to-Ethernet ASIX AX88179 based USB 3.0/2.0
  to Gigabit Ethernet adapters.
 
@@ -3446,10 +3459,10 @@ Provides: kmod-usb-net-cdc-ether-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6486
+Installed-Size: 6485
 Filename: kmod-usb-net-cdc-ether_6.18.65-1_x86_64.ipk
 Size: 7303
-SHA256sum: 2e62b78c3945e0e2655ec700c11c22ddba97bffab782f8356a269adb8295bfe5
+SHA256sum: 6905f657faf686af433dae8505c1c32039557f9b68bdff0cac1083e514e4dd4c
 Description:  Kernel support for USB CDC Ethernet devices
 
 Package: kmod-usb-net-ipheth
@@ -3459,10 +3472,10 @@ Provides: kmod-usb-net-ipheth-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6173
+Installed-Size: 6167
 Filename: kmod-usb-net-ipheth_6.18.65-1_x86_64.ipk
-Size: 6963
-SHA256sum: a28070b7df07c8114405ad1ced60c74764224be535c7caea2442ed6348656d06
+Size: 6952
+SHA256sum: 6056dc701e8d2c125df203945cba9163104a80116ceb2569ce796f27528ce11b
 Description:  Kernel support for Apple iPhone USB Ethernet driver
 
 Package: kmod-usb-net-rndis
@@ -3472,10 +3485,10 @@ Provides: kmod-usb-net-rndis-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 7140
+Installed-Size: 7138
 Filename: kmod-usb-net-rndis_6.18.65-1_x86_64.ipk
-Size: 7937
-SHA256sum: 565989d137c68a033b645cc89a8a30344f4f9e5d2e6e33f1d2a2169d0035f682
+Size: 7939
+SHA256sum: 5a06bba8edf1ab0e97287ef6445044603a11ce07eb0140d5463b6ff286892aea
 Description:  Kernel support for RNDIS connections
 
 Package: kmod-usb-net-rtl8150
@@ -3485,10 +3498,10 @@ Provides: kmod-usb-net-rtl8150-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 8238
+Installed-Size: 8236
 Filename: kmod-usb-net-rtl8150_6.18.65-1_x86_64.ipk
-Size: 9022
-SHA256sum: 2ca9d30cededc4cdf8070865b31b47762be6311fff1eb5c71b040d8f199e553a
+Size: 9019
+SHA256sum: 3156ddcdf001bc537bd9eb1ea8764d48014ce436e4c4eac9080bc9cd44c9d19f
 Description:  Kernel module for USB-to-Ethernet Realtek 8150 convertors
 
 Package: kmod-usb-net
@@ -3498,10 +3511,10 @@ Provides: kmod-usb-net-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 19010
+Installed-Size: 19006
 Filename: kmod-usb-net_6.18.65-1_x86_64.ipk
-Size: 19701
-SHA256sum: f343b27a9550ac7a9de4a53d14893e7c40dd0f88a95fe9fddb27c2a7a8503850
+Size: 19696
+SHA256sum: 8e72e879c67280c83a649034eb6f8c9a5f15323081594c094de8c9c3c15b3ebd
 Description:  Kernel modules for USB-to-Ethernet convertors
 
 Package: kmod-usb-printer
@@ -3511,10 +3524,10 @@ Provides: kmod-usb-printer-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 9757
+Installed-Size: 9755
 Filename: kmod-usb-printer_6.18.65-1_x86_64.ipk
-Size: 10517
-SHA256sum: b3cd213924ebdc696724b75ca7485b65a9d638d55b9248d470f6bf1f8d7b307a
+Size: 10523
+SHA256sum: 86311ed4d10ebc489a3f2b1e1d3814df0ba81192312bfdfa45bc5f5972e9816f
 Description:  Kernel support for USB printers
 
 Package: kmod-usb-storage-extras
@@ -3524,10 +3537,10 @@ Provides: kmod-usb-storage-extras-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 41782
+Installed-Size: 41784
 Filename: kmod-usb-storage-extras_6.18.65-1_x86_64.ipk
-Size: 42597
-SHA256sum: c56ff3cb2a89f0776ac4ac2eaaf329449b3f8c1387e71818375a1b7e6ae59d8d
+Size: 42610
+SHA256sum: faa70034b7e8e9d2a92fb758b44f4f8d2634ddb33d14812f6c47d76353d0d914
 Description:  Say Y here if you want to have some more drivers,
  such as for SmartMedia card readers
 
@@ -3538,10 +3551,10 @@ Provides: kmod-usb-storage-uas-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 12118
+Installed-Size: 12113
 Filename: kmod-usb-storage-uas_6.18.65-1_x86_64.ipk
-Size: 12939
-SHA256sum: 06b2de4d413b5ac39aea25becdc9b7d55a712861e9560b9e32ce2536968521cd
+Size: 12941
+SHA256sum: f2f9b4733f0543044f10f37e763e6e0cddc1d67a52598aa745b0dbdd48f2aeaa
 Description:  Say Y here if you want to include support for
  USB Attached SCSI (UAS/UASP), a higher
  performance protocol available on many
@@ -3556,8 +3569,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 225
 Filename: kmod-usb-storage_6.18.65-1_x86_64.ipk
-Size: 986
-SHA256sum: 8d66c6c75f9cf165de31848e106348a7986f15ccbdfc0a82405d848528266d18
+Size: 989
+SHA256sum: b81613d77d1ed26fccb9d9e35cfa6171f7bb966ce257364d36a29025519c6392
 Description:  Kernel support for USB Mass Storage devices
 
 Package: kmod-usb-uhci
@@ -3569,8 +3582,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 228
 Filename: kmod-usb-uhci_6.18.65-1_x86_64.ipk
-Size: 982
-SHA256sum: 5140fe7c3e68283f44f53483c548f40bd621e504216d64a391062bb05813dc0d
+Size: 975
+SHA256sum: e4900bcbe7463c36bd2aa56ee7875ca74f2972671bcfb5dc729fe59ed9e97068
 Description:  Kernel support for USB UHCI controllers
 
 Package: kmod-usb-xhci-hcd
@@ -3580,10 +3593,10 @@ Provides: kmod-usb-xhci-hcd-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 230
+Installed-Size: 229
 Filename: kmod-usb-xhci-hcd_6.18.65-1_x86_64.ipk
-Size: 1031
-SHA256sum: 1952c60b956d87ea40ad0ca6681d43deaea0c51cd4c7c5a96657b27b5e7d7038
+Size: 1030
+SHA256sum: 1c9643e6f3901fc927ee73c34a0ed9714dc15319517668f4b3f269e1358d189f
 Description:  The eXtensible Host Controller Interface (xHCI) is standard for USB 3.0
  "SuperSpeed" host controller hardware.
 
@@ -3596,8 +3609,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 227
 Filename: kmod-usb2-pci_6.18.65-1_x86_64.ipk
-Size: 987
-SHA256sum: 770c9b3e2fbd63a5be6fb12d57a2e3830edcbc9e56dc6e6c5220d3ce6edadaf9
+Size: 989
+SHA256sum: d14d939622be169631e94bc7c0bb141fb67bc5cc4ae9f3758947ee801c9c1ec2
 Description:  Kernel support for PCI USB2 (EHCI) controllers
 
 Package: kmod-usb2
@@ -3607,10 +3620,10 @@ Provides: kmod-usb2-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 8942
+Installed-Size: 8937
 Filename: kmod-usb2_6.18.65-1_x86_64.ipk
-Size: 9713
-SHA256sum: 521473f3f77a2dff8463c5071481e9acff3f693c2852707782c2f96c5be61f20
+Size: 9709
+SHA256sum: 25dc213f8b5c6b8bf77eac790e6bec497a2b1e1da6a5dc3380054dadf3e8c233
 Description:  Kernel support for USB2 (EHCI) controllers
 
 Package: kmod-usb3
@@ -3620,10 +3633,10 @@ Provides: kmod-usb3-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 6133
+Installed-Size: 6131
 Filename: kmod-usb3_6.18.65-1_x86_64.ipk
-Size: 6888
-SHA256sum: e9edc61b98025a46321022955bc052e13e13d5116d7ad88e7a355e735b586065
+Size: 6880
+SHA256sum: d74d0f6c9c9f64ad2c775e13932ddf7c1c5ffd5e084388502b629c58c684382c
 Description:  Kernel support for USB3 (XHCI) controllers
 
 Package: kmod-veth
@@ -3633,10 +3646,10 @@ Provides: kmod-veth-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 16396
+Installed-Size: 16394
 Filename: kmod-veth_6.18.65-1_x86_64.ipk
-Size: 17215
-SHA256sum: cfd3a961973aae6b728f9dd42232d51548d2a4575947c9004fb5327c35c773c0
+Size: 17202
+SHA256sum: 3c3962870adfed18735d50b086f77f88efc31681bf0dcd9a1951d8472a752bcd
 Description:  This device is a local ethernet tunnel. Devices are created in pairs.
  When one end receives the packet it appears on its pair and vice
  versa.
@@ -3648,10 +3661,10 @@ Provides: kmod-via-velocity-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 22726
+Installed-Size: 22722
 Filename: kmod-via-velocity_6.18.65-1_x86_64.ipk
-Size: 23445
-SHA256sum: 073194f3919411d805f2a7d5a42430ead59ff6ef8e6a7a6f5ceae09a97cb211b
+Size: 23438
+SHA256sum: 7a93796a8bb69a6236f448f1f3fff38cab2270f1db2d5f6a5aecb434d704c37b
 Description:  Kernel modules for VIA Velocity Gigabit Ethernet chipsets
 
 Package: kmod-vmxnet3
@@ -3663,8 +3676,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 181
 Filename: kmod-vmxnet3_6.18.65-1_x86_64.ipk
-Size: 934
-SHA256sum: 15f5553c275584888012e9b747fe832d19803a7ff5fe3f5b73eef25e95d8f59e
+Size: 931
+SHA256sum: 945bbfd04f297c3c7ebd44136aff7c63643bb29b6d22b53365da25ed4dd0c07d
 Description:  Kernel modules for VMware VMXNET3 ethernet adapters.
 
 Package: kmod-vxlan
@@ -3674,10 +3687,10 @@ Provides: kmod-vxlan-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 64820
+Installed-Size: 64816
 Filename: kmod-vxlan_6.18.65-1_x86_64.ipk
-Size: 65307
-SHA256sum: 70ea2845caa7c97ba59581c48e8b68cb6650b8ce689e55d3ade7496c02a98e95
+Size: 65311
+SHA256sum: 7ea9a94dde36105d94abc5dbd1bc806537113d8bb8b9ce26fad0e07881f9b52e
 Description:  Kernel module for supporting VXLAN in the Kernel.
  Requires Kernel 3.12 or newer.
 
@@ -3688,10 +3701,10 @@ Provides: kmod-wireguard-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 49040
+Installed-Size: 49035
 Filename: kmod-wireguard_6.18.65-1_x86_64.ipk
-Size: 49599
-SHA256sum: ec5cc7ab152eb93da4c0d4c52a4329bb67f8cf4f3ce059860b271f94eabeb09b
+Size: 49587
+SHA256sum: dcbc6882f4cd10d56e98226d08fd6df2a41c2180b94e20e8f50edf86de203687
 Description:  WireGuard is a novel VPN that runs inside the Linux Kernel and utilizes
  state-of-the-art cryptography. It aims to be faster, simpler, leaner, and
  more useful than IPSec, while avoiding the massive headache. It intends to
@@ -3706,10 +3719,10 @@ Provides: kmod-xdp-sockets-diag-any
 License: GPL-2.0
 Section: kernel
 Architecture: x86_64
-Installed-Size: 3137
+Installed-Size: 3134
 Filename: kmod-xdp-sockets-diag_6.18.65-1_x86_64.ipk
-Size: 3924
-SHA256sum: 458a43ff3cb36080b37f309a77959ff2b015f574ac39b18f71ecaf58b3fad10f
+Size: 3914
+SHA256sum: 8988fc532809c241adb08d26402a3cf86510f7cea18bfb389e7d681f059e350f
 Description:  Support for PF_XDP sockets monitoring interface used by the ss tool
 
 Package: libatomic1
@@ -3722,10 +3735,10 @@ ABIVersion: 1
 Status: unknown hold not-installed
 Essential: yes
 Architecture: x86_64
-Installed-Size: 6941
+Installed-Size: 6942
 Filename: libatomic1_13.3.0-4_x86_64.ipk
-Size: 7751
-SHA256sum: 04f70d15972712dc79cc76d9056f58306284fef409da1533b0885baace281d40
+Size: 7752
+SHA256sum: f282004a89d6027d60435c82b2ed87fc732c7f1a2ae65a71389fe0cbf35fbe50
 Description:  Atomic support library
 
 Package: libgcc1
@@ -3737,10 +3750,10 @@ ABIVersion: 1
 Status: unknown hold not-installed
 Essential: yes
 Architecture: x86_64
-Installed-Size: 44140
+Installed-Size: 44141
 Filename: libgcc1_13.3.0-4_x86_64.ipk
-Size: 44999
-SHA256sum: ef2b08326d09c5abc542ffb147725db3fa76bde784419ad436a12c03bf6905b7
+Size: 44985
+SHA256sum: f5be0a3e54a2ef3f1f4f04782e3bee5f8ad4576244faa798c997130d99aef340
 Description:  GCC support library
 
 Package: libip4tc2
@@ -3754,8 +3767,8 @@ CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
 Installed-Size: 12847
 Filename: libip4tc2_1.8.7-2_x86_64.ipk
-Size: 13600
-SHA256sum: 7a197b7d0e95b5d7023b206ad23d649e47ca45fe9fb3667f0e09a6e7bba96744
+Size: 13597
+SHA256sum: e3347736d6c249a56d877d0f77d19044e6174a94cf4b428e4bf86fa767b21717
 Description:  IPv4 firewall - shared libiptc library
 
 Package: libip6tc2
@@ -3769,8 +3782,8 @@ CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
 Installed-Size: 13116
 Filename: libip6tc2_1.8.7-2_x86_64.ipk
-Size: 13862
-SHA256sum: a8bfc64d32498b3bd5a051986477ca1b22c1540888dcb455991939ed0d03e534
+Size: 13867
+SHA256sum: 744d9fe4f4f674e39c8161c73194f1abb652a759213041e67a078b589c992fe4
 Description:  IPv6 firewall - shared libiptc library
 
 Package: libiptext0
@@ -3782,10 +3795,10 @@ Section: libs
 ABIVersion: 0
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 44033
+Installed-Size: 44295
 Filename: libiptext0_1.8.7-2_x86_64.ipk
-Size: 44831
-SHA256sum: 7f3d27e9e429da052fb2754804bbc9b0fd85d2184c5a170dca152a0070ed722f
+Size: 45102
+SHA256sum: d4ccc756b1d426e8968bcf7cc73676dae89e3bb2edbfe7d4b3d291f8cb5cb063
 Description:  IPv4 firewall - shared libiptext library
 
 Package: libiptext6-0
@@ -3799,8 +3812,8 @@ CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
 Installed-Size: 11809
 Filename: libiptext6-0_1.8.7-2_x86_64.ipk
-Size: 12593
-SHA256sum: 1fc2a16d044801b3da726a8b46e832fb7737e02be49270ef397ef7a367c0c339
+Size: 12602
+SHA256sum: 46784444ad59567f181f271508e64cece7b280191cd2739844f5f01050b94a1e
 Description:  IPv6 firewall - shared libiptext library
 
 Package: libiwinfo-data
@@ -3810,10 +3823,10 @@ Provides: libiwinfo-data-any
 License: GPL-2.0
 Section: opt
 Architecture: x86_64
-Installed-Size: 3271
+Installed-Size: 3270
 Filename: libiwinfo-data_2026-05-26-66bdd1a0-1_x86_64.ipk
-Size: 3999
-SHA256sum: 7853da2442fde6c9305b8faac6acf453f2c2af7492dc94038286cf0622ae9772
+Size: 4001
+SHA256sum: 822a351b99b6b61d65bda031d99c531709944f7b5b8bc53d3320569baa18699e
 Description:  libiwinfo Lua binding
 
 Package: libiwinfo20230701
@@ -3824,10 +3837,10 @@ License: GPL-2.0
 Section: libs
 ABIVersion: 20230701
 Architecture: x86_64
-Installed-Size: 32809
+Installed-Size: 32811
 Filename: libiwinfo20230701_2026-05-26-66bdd1a0-1_x86_64.ipk
-Size: 33667
-SHA256sum: 0afe3f28a59c108e5fbb6edb6f6b824d9a1095899f950dff753f14b5eabccd39
+Size: 33662
+SHA256sum: 9cdb483ce3bb174de12f7bf6213734763655ec6bc227065866a8333fc9f0ff7b
 Description:  Wireless information library with simplified API for nl80211
  and wext driver interfaces.
 
@@ -3842,8 +3855,8 @@ Essential: yes
 Architecture: x86_64
 Installed-Size: 117
 Filename: libpthread_1.2.5-4_x86_64.ipk
-Size: 886
-SHA256sum: 751d2dca8e4c5c0872046a258947de89a1f72904d8c0477d5059011058f8d619
+Size: 884
+SHA256sum: e22b514ed85e58700a312e1bac52d75fa6b16bb0e440ab3337fcc797c0adfcdf
 Description:  POSIX thread library
 
 Package: librt
@@ -3857,8 +3870,8 @@ Essential: yes
 Architecture: x86_64
 Installed-Size: 117
 Filename: librt_1.2.5-4_x86_64.ipk
-Size: 899
-SHA256sum: c9eadf1f1fe9429ceb2262cb5dbcd96f1ee32f7931550e35b700e3e23205faf7
+Size: 898
+SHA256sum: 88992f08b7c68f7f443e4707d50a0462aafae2a3916c42de2a5dd105c6720aaa
 Description:  POSIX.1b RealTime extension library
 
 Package: libstdcpp6
@@ -3870,10 +3883,10 @@ ABIVersion: 6
 Status: unknown hold not-installed
 Essential: yes
 Architecture: x86_64
-Installed-Size: 654420
+Installed-Size: 654422
 Filename: libstdcpp6_13.3.0-4_x86_64.ipk
-Size: 652867
-SHA256sum: 48fa68694aae556c24fc4fb3e7e4e823776284ffd881ae18083bfb2a617cef54
+Size: 652877
+SHA256sum: 128cc1070e988030388346fc3af18d808d0a2b0e1d6c519d618e95aecca9fab0
 Description:  GNU Standard C++ Library v3
 
 Package: libxtables12
@@ -3885,10 +3898,10 @@ Section: libs
 ABIVersion: 12
 CPE-ID: cpe:/a:netfilter_core_team:iptables
 Architecture: x86_64
-Installed-Size: 24655
+Installed-Size: 24652
 Filename: libxtables12_1.8.7-2_x86_64.ipk
-Size: 25367
-SHA256sum: e5eb15397a5829a00a6128cdf2d7cb70bb5ce64beb0e70281f36df004c8202d8
+Size: 25359
+SHA256sum: 9f8f275fb9c552f0dd99bb450d82b945598b883038bc99d8db5ad427accf0111
 Description:  IPv4/IPv6 firewall - shared xtables library
 
 Package: mtd
@@ -3900,8 +3913,8 @@ Section: utils
 Architecture: x86_64
 Installed-Size: 13287
 Filename: mtd_28_x86_64.ipk
-Size: 14047
-SHA256sum: e70015fd6482761bdf623b1286415e4e9092f6364f312c719702498f38f78b30
+Size: 14044
+SHA256sum: 7db1ce19d2da841267184052657328b357ef92ab2cd477ae7b03959e950eb853
 Description:  This package contains an utility useful to upgrade from other firmware or 
  older OpenWrt releases.
 
