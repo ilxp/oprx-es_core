@@ -11,16 +11,16 @@ SHA256sum: b97d549916240e186225a6c4b0ee71d41b2fd746ef35cc5fc6a7746f231ae1f5
 Description:  AMDGPU Video Driver firmware
 
 Package: base-files
-Version: 1-26.11.29
+Version: 1-26.11.30
 Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, fstools, fwtool, procd, busybox
 Provides: base-files-any
 License: GPL-2.0
 Section: base
 Architecture: x86_64
-Installed-Size: 30917381
-Filename: base-files_1-26.11.29_x86_64.ipk
-Size: 30897341
-SHA256sum: ebb6e0af0e466fce20ca0a4ddc39b1aaff1b633cc791fb7d7163795a7d374f37
+Installed-Size: 30922343
+Filename: base-files_1-26.11.30_x86_64.ipk
+Size: 30904056
+SHA256sum: edd5eaac78e0c6dbe933281fcd9f599574ee2c2ebc0e5fca4f211056548e9c82
 Description:  This package contains a base filesystem and system scripts for OpenWrt.
 
 Package: block-mount
@@ -3021,8 +3021,8 @@ Section: kernel
 Architecture: x86_64
 Installed-Size: 37867
 Filename: kmod-ovpn-backports_6.18.65+7.0.0.2026032400-7_x86_64.ipk
-Size: 38613
-SHA256sum: e16c8053f6347e2b19e193b26c127b80e9206658b77185e99f2fd9b41a27f231
+Size: 38620
+SHA256sum: cee265252595085f883ce622cb765c0e32b994e2b2753dacb7b2cba9cad71fe1
 Description:  This module enhances the performance of the OpenVPN userspace software
  by offloading the data channel processing to kernelspace.
 
